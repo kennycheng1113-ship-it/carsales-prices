@@ -1,0 +1,1272 @@
+{
+ "version": "2026-12-24",
+ "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
+ "cars": [
+  {
+   "id": "emas5-prime",
+   "brand": "Proton",
+   "model": "e.MAS 5",
+   "variant": "Prime",
+   "photo": "photos/emas5-prime.png",
+   "price": 59800,
+   "insured": 56000,
+   "roadTax": 30,
+   "rebate": 3000,
+   "loanRate": 1.93,
+   "loanYears": 5,
+   "promo": "Power Pack: 送 7kW 充电器 · 贷款 1.93% (5 年) · Carsome trade-in RM1,000",
+   "notes": "纯电 EV · CATL LFP 电池 30.12 kWh\n续航 WLTP 225 km / NEDC 285 km\n58 kW · 130 Nm · 0-50km/h 4.4 秒\n快充 DC 53 kW (30-80% 约 21 分钟) · AC 6.6 kW\n后驱 RWD · Halogen 头灯\n\n💰 OTR 不含保险: 私人 RM59,800 / 公司 RM60,000\n🔥 Special Launch Price: 私人 RM56,800 / 公司 RM57,000\n🛡 建议保额 (私人): RM56,000\n\ne.MAS 5 Power Pack:\n• 送 7kW 家用充电器 + 3-pin 充电器\n• 5 年无限上网\n• 5 年贷款利率 1.93%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Jade Green、Marble Cream、Quartz Rose、Graphite Silver、Slate Grey\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 5 Brochure.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas5.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 5 Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas5-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas5-premium",
+   "brand": "Proton",
+   "model": "e.MAS 5",
+   "variant": "Premium",
+   "photo": "photos/emas5-premium.png",
+   "price": 72800,
+   "insured": 69000,
+   "roadTax": 60,
+   "rebate": 3000,
+   "loanRate": 1.93,
+   "loanYears": 5,
+   "promo": "Power Pack: 送 7kW 充电器 · 贷款 1.93% (5 年) · Carsome trade-in RM1,000",
+   "notes": "纯电 EV · CATL LFP 电池 40.16 kWh\n续航 WLTP 325 km / NEDC 385 km\n85 kW · 160 Nm · 0-50km/h 3.9 秒\n快充 DC 71 kW (30-80% 约 21 分钟) · AC 6.6 kW\n后驱 RWD · LED 头灯 · ADAS 驾驶辅助 · 360° 摄像头\n\n💰 OTR 不含保险: 私人 RM72,800 / 公司 RM73,000\n🔥 Special Launch Price: 私人 RM69,800 / 公司 RM70,000\n🛡 建议保额 (私人): RM69,000\n\ne.MAS 5 Power Pack:\n• 送 7kW 家用充电器 + 3-pin 充电器\n• 5 年无限上网\n• 5 年贷款利率 1.93%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Jade Green、Marble Cream、Quartz Rose、Graphite Silver、Slate Grey\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 5 Brochure.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas5.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 5 Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas5-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas7-prime",
+   "brand": "Proton",
+   "model": "e.MAS 7",
+   "variant": "Prime",
+   "photo": "photos/emas7-prime.png",
+   "price": 103800,
+   "insured": 96000,
+   "roadTax": 180,
+   "rebate": 7000,
+   "promo": "Launch Rebate RM7,000 · Power Pack+ 送充电器、V2L、Trade-in RM5,000",
+   "notes": "纯电 SUV · AEGIS 刀片电池 49.52 kWh\n续航 WLTP 345 km / NEDC 410 km\n160 kW · 320 Nm · 0-100km/h 6.9 秒 · 极速 175 km/h\n快充 DC 80 kW (30-80% 约 20 分钟) · AC 11 kW (10-100% 4.9 小时)\n18 寸 225/55 R18 · 车重 1,662 kg · 15.4\" 2.5K 屏幕\n\n💰 OTR 不含保险: 私人 RM103,800 / 公司 RM104,000\n🔥 Launch Rebate RM7,000: 私人 RM96,800 / 公司 RM97,000\n🛡 建议保额 (私人): RM96,000\n\ne.MAS 7 Power Pack+:\n• 送 7kW 家用充电器 (RM1,500)\n• 送 V2L 转接头 (RM500)\n• 5 年无限上网 (RM1,800)\n• Trade-in 回扣 RM5,000\n• 送 Tonneau cover\n\n颜色: Platinum Silver、Turquoise Green、Slate Grey、Quartz Rose、Lithium White、Obsidian Black\n内装: Indigo Blue / Alabaster White（白内装只限 Turquoise Green & Quartz Rose 的 Premium / Premium Plus）\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 7 Brochure 2026.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7-2026.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 7 Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas7-premium",
+   "brand": "Proton",
+   "model": "e.MAS 7",
+   "variant": "Premium",
+   "photo": "photos/emas7-premium.png",
+   "price": 119800,
+   "insured": 112000,
+   "roadTax": 180,
+   "rebate": 7000,
+   "promo": "Launch Rebate RM7,000 · Power Pack+ 送充电器、V2L、Trade-in RM5,000",
+   "notes": "纯电 SUV · AEGIS 刀片电池 60.22 kWh\n续航 WLTP 410 km / NEDC 470 km\n160 kW · 320 Nm · 0-100km/h 7.1 秒 · 极速 175 km/h\n快充 DC 100 kW (30-80% 约 20 分钟) · AC 11 kW (10-100% 6.1 小时)\n19 寸 235/50 R19 · 车重 1,765 kg\n全景天窗 · 电动尾门 · HUD 抬头显示 · 前座通风 · 16 喇叭 Flyme 音响 · 256 色氛围灯\n\n💰 OTR 不含保险: 私人 RM119,800 / 公司 RM120,000\n🔥 Launch Rebate RM7,000: 私人 RM112,800 / 公司 RM113,000\n🛡 建议保额 (私人): RM112,000\n\ne.MAS 7 Power Pack+:\n• 送 7kW 家用充电器 (RM1,500)\n• 送 V2L 转接头 (RM500)\n• 5 年无限上网 (RM1,800)\n• Trade-in 回扣 RM5,000\n• 送 Tonneau cover\n\n颜色: Platinum Silver、Turquoise Green、Slate Grey、Quartz Rose、Lithium White、Obsidian Black\n内装: Indigo Blue / Alabaster White（白内装只限 Turquoise Green & Quartz Rose 的 Premium / Premium Plus）\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 7 Brochure 2026.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7-2026.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 7 Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas7-premiumplus",
+   "brand": "Proton",
+   "model": "e.MAS 7",
+   "variant": "Premium Plus",
+   "photo": "photos/emas7-premiumplus.png",
+   "price": 125800,
+   "insured": 118000,
+   "roadTax": 180,
+   "rebate": 7000,
+   "promo": "Launch Rebate RM7,000 · Power Pack+ 送充电器、V2L、Trade-in RM5,000",
+   "notes": "纯电 SUV · 最高配 · AEGIS 刀片电池 68.39 kWh\n续航 WLTP 450 km / NEDC 525 km\n160 kW · 320 Nm · 0-100km/h 7.6 秒 · 极速 175 km/h\n快充 DC 115 kW (30-80% 约 20 分钟) · AC 11 kW (10-100% 6.7 小时)\n19 寸 235/50 R19 · 车重 1,815 kg\n\n比 Premium 多:\n• 前座通风 + 按摩座椅\n• 副驾 4 向电动座椅 + 记忆功能 · 副驾腿托\n• 新 ADAS: Evasive Manoeuvre Assist、Front Cross-Traffic Alert、Active Lane Change Assist\n\n💰 OTR 不含保险: 私人 RM125,800 / 公司 RM126,000\n🔥 Launch Rebate RM7,000: 私人 RM118,800 / 公司 RM119,000\n🛡 建议保额 (私人): RM118,000\n\ne.MAS 7 Power Pack+:\n• 送 7kW 家用充电器 (RM1,500)\n• 送 V2L 转接头 (RM500)\n• 5 年无限上网 (RM1,800)\n• Trade-in 回扣 RM5,000\n• 送 Tonneau cover\n\n颜色: Platinum Silver、Turquoise Green、Slate Grey、Quartz Rose、Lithium White、Obsidian Black\n内装: Indigo Blue / Alabaster White（白内装只限 Turquoise Green & Quartz Rose 的 Premium / Premium Plus）\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 7 Brochure 2026.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7-2026.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 7 Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas7phev-prime",
+   "brand": "Proton",
+   "model": "e.MAS 7 PHEV",
+   "variant": "Prime",
+   "photo": "photos/phev-prime.png",
+   "price": 109800,
+   "insured": 105000,
+   "roadTax": 120,
+   "rebate": 4000,
+   "loanRate": 1.68,
+   "loanYears": 5,
+   "promo": "Launch Power Pack: 送 7kW 充电器 · 贷款低至 1.68% (5 年) · Carsome trade-in RM1,000",
+   "notes": "PHEV 插电混动 · 1.5L 引擎 + 电动马达 (前驱 FWD)\n电池 18.4 kWh LFP · 纯电续航 105 km (NEDC)\n总续航 1,000 km · 油耗 4.3 L/100km (NEDC)\n综合 193 kW · 262 Nm · 0-100km/h 8.0 秒\n快充 DC 30 kW · AC 6.6 kW · 18 寸轮胎 · 油箱 51 L\n\n💰 OTR 不含保险: 私人 RM109,800 / 公司 RM110,150\n🔥 Special Launch Price: 私人 RM105,800 / 公司 RM106,150\n🛡 建议保额 (私人): RM105,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• 送 7kW 家用充电器\n• 5 年每月 2GB 上网\n• 5 年贷款利率低至 1.68%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Aquamarine Blue、Obsidian Black、Galena Grey、Lithium White、Mercury Silver、Emerald Green\n内装: Alabaster White / Onyx Black",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 7 PHEV Brochure.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7phev.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 7 PHEV Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7phev-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas7phev-premium",
+   "brand": "Proton",
+   "model": "e.MAS 7 PHEV",
+   "variant": "Premium",
+   "photo": "photos/phev-premium.png",
+   "price": 123800,
+   "insured": 119000,
+   "roadTax": 120,
+   "rebate": 4000,
+   "loanRate": 1.68,
+   "loanYears": 5,
+   "promo": "Launch Power Pack: 送 7kW 充电器 · 贷款低至 1.68% (5 年) · Carsome trade-in RM1,000",
+   "notes": "PHEV 插电混动 · 1.5L 引擎 + 电动马达 (前驱 FWD)\n电池 29.8 kWh LFP · 纯电续航 170 km (NEDC)\n总续航 1,065 km · 油耗 4.4 L/100km (NEDC)\n综合 193 kW · 262 Nm · 0-100km/h 8.2 秒\n快充 DC 60 kW · AC 6.6 kW · 19 寸轮胎 · 油箱 51 L\n\n💰 OTR 不含保险: 私人 RM123,800 / 公司 RM124,150\n🔥 Special Launch Price: 私人 RM119,800 / 公司 RM120,150\n🛡 建议保额 (私人): RM119,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• 送 7kW 家用充电器\n• 5 年每月 2GB 上网\n• 5 年贷款利率低至 1.68%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Aquamarine Blue、Obsidian Black、Galena Grey、Lithium White、Mercury Silver、Emerald Green\n内装: Alabaster White / Onyx Black",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 7 PHEV Brochure.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7phev.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 7 PHEV Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7phev-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "emas7phev-premiumplus",
+   "brand": "Proton",
+   "model": "e.MAS 7 PHEV",
+   "variant": "Premium Plus",
+   "photo": "photos/phev-premiumplus.png",
+   "price": 129800,
+   "insured": 125000,
+   "roadTax": 120,
+   "rebate": 4000,
+   "loanRate": 1.68,
+   "loanYears": 5,
+   "promo": "Launch Power Pack: 送 7kW 充电器 · 贷款低至 1.68% (5 年) · Carsome trade-in RM1,000",
+   "notes": "PHEV 插电混动 · 最高配\n电池 29.8 kWh LFP · 纯电续航 170 km (NEDC)\n总续航 1,065 km · 油耗 4.4 L/100km (NEDC)\n综合 193 kW · 262 Nm · 0-100km/h 8.2 秒\n快充 DC 60 kW · AC 6.6 kW · 19 寸轮胎 · 油箱 51 L\n（详细配置看 brochure 规格表）\n\n💰 OTR 不含保险: 私人 RM129,800 / 公司 RM130,150\n🔥 Special Launch Price: 私人 RM125,800 / 公司 RM126,150\n🛡 建议保额 (私人): RM125,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• 送 7kW 家用充电器\n• 5 年每月 2GB 上网\n• 5 年贷款利率低至 1.68%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Aquamarine Blue、Obsidian Black、Galena Grey、Lithium White、Mercury Silver、Emerald Green\n内装: Alabaster White / Onyx Black",
+   "brochures": [
+    {
+     "name": "PROTON e.MAS 7 PHEV Brochure.pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7phev.pdf"
+    },
+    {
+     "name": "PROTON e.MAS 7 PHEV Price List (Semenanjung).pdf",
+     "type": "application/pdf",
+     "asset": "brochures/emas7phev-price.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-vios-15e",
+   "brand": "Toyota",
+   "model": "Vios",
+   "variant": "1.5E AT",
+   "photo": "photos/toyota-vios.jpg",
+   "price": 90600,
+   "insured": 90000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM90,310.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM90,600 · 保额 RM90,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Vios Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/vios/october-2026/toyota-vios-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Vios Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/vios-hev/july-2026/1.0-pm(ip)-vios.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-vios-15g",
+   "brand": "Toyota",
+   "model": "Vios",
+   "variant": "1.5G AT",
+   "photo": "photos/toyota-vios.jpg",
+   "price": 96600,
+   "insured": 96000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM96,310.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM96,600 · 保额 RM96,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Vios Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/vios/october-2026/toyota-vios-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Vios Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/vios-hev/july-2026/1.0-pm(ip)-vios.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-vios-hev",
+   "brand": "Toyota",
+   "model": "Vios",
+   "variant": "1.5 HEV AT",
+   "photo": "photos/toyota-vios-hev.jpg",
+   "price": 103900,
+   "insured": 103000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM103,610.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM103,900 · 保额 RM103,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Vios Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/vios-hev/april-2026/toyota-vios-hev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Vios Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/vios-hev/july-2026/1.0-pm(ip)-vios.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-vios-hev-grs",
+   "brand": "Toyota",
+   "model": "Vios",
+   "variant": "1.5 HEV GR Sport AT",
+   "photo": "photos/toyota-vios-hev.jpg",
+   "price": 109900,
+   "insured": 109000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM109,610.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM109,900 · 保额 RM109,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Vios Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/vios-hev-grs/april-2026/toyota-vios-hev-gr-sport-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Vios Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/vios-hev/july-2026/1.0-pm(ip)-vios.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-yaris-15e",
+   "brand": "Toyota",
+   "model": "Yaris",
+   "variant": "1.5E AT",
+   "photo": "photos/toyota-yaris.jpg",
+   "price": 90400,
+   "insured": 90000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM90,110.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM90,400 · 保额 RM90,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Yaris Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/yaris/november-2026/v4/yaris-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Yaris Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/yaris/november-2026/1.0-pm(ipte)-yaris-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-yaris-15g",
+   "brand": "Toyota",
+   "model": "Yaris",
+   "variant": "1.5G AT",
+   "photo": "photos/toyota-yaris.jpg",
+   "price": 96400,
+   "insured": 96000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM96,110.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM96,400 · 保额 RM96,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Yaris Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/yaris/november-2026/v4/yaris-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Yaris Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/yaris/november-2026/1.0-pm(ipte)-yaris-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-yariscross-15s",
+   "brand": "Toyota",
+   "model": "Yaris Cross",
+   "variant": "1.5S",
+   "photo": "photos/toyota-yaris-cross.jpg",
+   "price": 99900,
+   "insured": 99000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM99,580.00\n路税 RM120.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM99,900 · 保额 RM99,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Yaris Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/yaris-cross/october-2026/all-new-yaris-cross-hev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Yaris Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/toyota-yaris-cros-and-hev/july-2026/1.0-pm(ip)-yaris-cross.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-yariscross-hev",
+   "brand": "Toyota",
+   "model": "Yaris Cross",
+   "variant": "1.5S HEV",
+   "photo": "photos/toyota-yaris-cross.jpg",
+   "price": 109900,
+   "insured": 109000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM109,580.00\n路税 RM120.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM109,900 · 保额 RM109,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Yaris Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/yaris-cross/october-2026/all-new-yaris-cross-hev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Yaris Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/toyota-yaris-cros-and-hev/july-2026/1.0-pm(ip)-yaris-cross.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-veloz",
+   "brand": "Toyota",
+   "model": "Veloz",
+   "variant": "1.5 AT",
+   "photo": "photos/toyota-veloz.jpg",
+   "price": 95000,
+   "insured": 94000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,496 cc 汽油 · 7 座\n\n西马 Individual Private：\nSelling Price RM94,710.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM95,000 · 保额 RM94,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Veloz Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/veloz/november-2026/veloz-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Veloz Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/veloz/july-2026/1.0-pm-veloz-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-corolla-18g",
+   "brand": "Toyota",
+   "model": "Corolla",
+   "variant": "1.8G AT",
+   "photo": "photos/toyota-corolla.jpg",
+   "price": 144800,
+   "insured": 144000,
+   "roadTax": 279.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,798 cc 汽油\n\n西马 Individual Private：\nSelling Price RM144,120.80\nPuspakom RM50\n路税 RM279.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM144,800 · 保额 RM144,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Corolla Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/corolla/march-2026/v3/corolla-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Corolla Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/corolla/july-2026/1.0-pm-(ipte)-corolla.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-corolla-grs",
+   "brand": "Toyota",
+   "model": "Corolla",
+   "variant": "1.8 GR Sport AT",
+   "photo": "photos/toyota-corolla.jpg",
+   "price": 149800,
+   "insured": 149000,
+   "roadTax": 279.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,798 cc 汽油\n\n西马 Individual Private：\nSelling Price RM149,120.80\nPuspakom RM50\n路税 RM279.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM149,800 · 保额 RM149,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Corolla Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/corolla-gr-sport/october-2026/corolla-gr-sport-brochure.pdf"
+    },
+    {
+     "name": "Toyota Corolla Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/corolla/july-2026/1.0-pm-(ipte)-corolla.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-cc-18v",
+   "brand": "Toyota",
+   "model": "Corolla Cross",
+   "variant": "1.8V AT",
+   "photo": "photos/toyota-corolla-cross.jpg",
+   "price": 133800,
+   "insured": 133000,
+   "roadTax": 359.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,798 cc 汽油\n\n西马 Individual Private：\nSelling Price RM133,090.60\n路税 RM359.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM133,800 · 保额 RM133,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Corolla Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/corolla-cross-hev/2026/october/corolla-cross-hev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Corolla Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/corolla-cross/july-2026/v2/1.0-pm(ip)-corolla-cross-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-cc-hev",
+   "brand": "Toyota",
+   "model": "Corolla Cross",
+   "variant": "1.8 HEV AT",
+   "photo": "photos/toyota-corolla-cross.jpg",
+   "price": 140800,
+   "insured": 140000,
+   "roadTax": 359.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,798 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM140,090.60\n路税 RM359.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM140,800 · 保额 RM140,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Corolla Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/corolla-cross-hev/2026/october/corolla-cross-hev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Corolla Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/corolla-cross/july-2026/v2/1.0-pm(ip)-corolla-cross-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-cc-hev-grs",
+   "brand": "Toyota",
+   "model": "Corolla Cross",
+   "variant": "1.8 HEV GR Sport AT",
+   "photo": "photos/toyota-corolla-cross.jpg",
+   "price": 148800,
+   "insured": 148000,
+   "roadTax": 359.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1,798 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM148,090.60\n路税 RM359.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM148,800 · 保额 RM148,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Corolla Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/corolla-cross-hev-gr/2026/october/corolla-cross-hev-gr-sport-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Corolla Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/corolla-cross/july-2026/v2/1.0-pm(ip)-corolla-cross-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-camry-25v",
+   "brand": "Toyota",
+   "model": "Camry",
+   "variant": "2.5V AT",
+   "photo": "photos/toyota-camry.jpg",
+   "price": 221800,
+   "insured": 220000,
+   "roadTax": 867,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,487 cc 汽油\n\n西马 Individual Private：\nSelling Price RM220,533.00\nPuspakom RM50\n路税 RM867.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM221,800 · 保额 RM220,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Camry Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/camry-hev-and-ice/july-2026/1.0-pm-(ipte)-camry.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-camry-hev",
+   "brand": "Toyota",
+   "model": "Camry",
+   "variant": "2.5 HEV",
+   "photo": "photos/toyota-camry.jpg",
+   "price": 248800,
+   "insured": 247000,
+   "roadTax": 867,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,487 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM247,533.00\nPuspakom RM50\n路税 RM867.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM248,800 · 保额 RM247,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Camry Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/camry-hev-and-ice/july-2026/1.0-pm-(ipte)-camry.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-zenix-20v",
+   "brand": "Toyota",
+   "model": "Innova Zenix",
+   "variant": "2.0V",
+   "photo": "photos/toyota-zenix.jpg",
+   "price": 165000,
+   "insured": 164000,
+   "roadTax": 373.5,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,987 cc 汽油 · 7 座\n\n西马 Individual Private：\nSelling Price RM164,226.50\nPuspakom RM50\n路税 RM373.50 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM165,000 · 保额 RM164,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Innova Zenix Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/august-2025/innova-zenix/v2/Innova-Zenix-e-Brochure.pdf"
+    },
+    {
+     "name": "Toyota Innova Zenix Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/zenix/july-2026/1.0-pm-(ipte)-innova-zenix.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-zenix-hev",
+   "brand": "Toyota",
+   "model": "Innova Zenix",
+   "variant": "2.0 HEV",
+   "photo": "photos/toyota-zenix.jpg",
+   "price": 202000,
+   "insured": 201000,
+   "roadTax": 373.5,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,987 cc Hybrid · 7 座\n\n西马 Individual Private：\nSelling Price RM201,226.50\nPuspakom RM50\n路税 RM373.50 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM202,000 · 保额 RM201,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Innova Zenix Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/august-2025/innova-zenix/v2/Innova-Zenix-e-Brochure.pdf"
+    },
+    {
+     "name": "Toyota Innova Zenix Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/zenix/july-2026/1.0-pm-(ipte)-innova-zenix.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-harrier-hev",
+   "brand": "Toyota",
+   "model": "Harrier",
+   "variant": "2.5 HEV",
+   "photo": "photos/toyota-harrier.jpg",
+   "price": 289000,
+   "insured": 287000,
+   "roadTax": 829.6,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,487 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM287,770.40\nPuspakom RM50\n路税 RM829.60 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM289,000 · 保额 RM287,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Harrier Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/harrier-hev/october-2026/v4/harrier-hev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Harrier Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/harrier-hev/november-2026/1.0-pm-ipte-cpte-harrier.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-fortuner-24",
+   "brand": "Toyota",
+   "model": "Fortuner",
+   "variant": "2.4 AT 4x4",
+   "photo": "photos/toyota-fortuner.jpg",
+   "price": 195880,
+   "insured": 194000,
+   "roadTax": 754.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM194,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM195,880 · 保额 RM194,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Fortuner Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/fortuner/2026/july/v2/fortuner-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Fortuner Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/fortuner/july-2026/v4/1.0-pm-(ipte)-fortuner-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-fortuner-27srz",
+   "brand": "Toyota",
+   "model": "Fortuner",
+   "variant": "2.7 SRZ AT 4x4",
+   "photo": "photos/toyota-fortuner.jpg",
+   "price": 202880,
+   "insured": 201000,
+   "roadTax": 1150.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,694 cc 汽油\n\n西马 Individual Private：\nSelling Price RM201,379.60\n路税 RM1150.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM202,880 · 保额 RM201,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Fortuner Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/fortuner/2026/july/v2/fortuner-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Fortuner Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/fortuner/july-2026/v4/1.0-pm-(ipte)-fortuner-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-fortuner-28vrz",
+   "brand": "Toyota",
+   "model": "Fortuner",
+   "variant": "2.8 VRZ AT 4x4",
+   "photo": "photos/toyota-fortuner.jpg",
+   "price": 241880,
+   "insured": 240000,
+   "roadTax": 1248,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM240,282.00\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM241,880 · 保额 RM240,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Fortuner Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/fortuner/2026/july/v2/fortuner-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Fortuner Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/fortuner/july-2026/v4/1.0-pm-(ipte)-fortuner-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-sc24",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "S/Cab 2.4 MT 4x4",
+   "photo": "photos/toyota-hilux.jpg",
+   "price": 104880,
+   "insured": 103000,
+   "roadTax": 754.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM103,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM104,880 · 保额 RM103,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux/2026/october/hilux-gr-s-rogue-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux/july-2026/v3/1.0-pm-(ipte)-hilux-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-dc24e-mt",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "D/Cab 2.4E MT 4x4",
+   "photo": "photos/toyota-hilux.jpg",
+   "price": 117880,
+   "insured": 116000,
+   "roadTax": 754.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM116,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM117,880 · 保额 RM116,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux/2026/october/hilux-gr-s-rogue-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux/july-2026/v3/1.0-pm-(ipte)-hilux-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-dc24e-at",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "D/Cab 2.4E AT 4x4",
+   "photo": "photos/toyota-hilux.jpg",
+   "price": 119880,
+   "insured": 118000,
+   "roadTax": 754.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM118,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM119,880 · 保额 RM118,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux/2026/october/hilux-gr-s-rogue-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux/july-2026/v3/1.0-pm-(ipte)-hilux-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-dc24v",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "D/Cab 2.4V AT 4x4",
+   "photo": "photos/toyota-hilux.jpg",
+   "price": 149580,
+   "insured": 148000,
+   "roadTax": 754.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM148,475.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM149,580 · 保额 RM148,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux/2026/october/hilux-gr-s-rogue-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux/july-2026/v3/1.0-pm-(ipte)-hilux-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-rogue",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "D/Cab 2.8 Rogue AT 4x4",
+   "photo": "photos/toyota-hilux.jpg",
+   "price": 163080,
+   "insured": 161000,
+   "roadTax": 1248,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM161,482.00\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM163,080 · 保额 RM161,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux/2026/october/hilux-gr-s-rogue-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux/july-2026/v3/1.0-pm-(ipte)-hilux-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-grs",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "D/Cab 2.8 GR Sport AT 4x4",
+   "photo": "photos/toyota-hilux.jpg",
+   "price": 173280,
+   "insured": 171000,
+   "roadTax": 1248,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM171,682.00\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM173,280 · 保额 RM171,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux/2026/october/hilux-gr-s-rogue-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux/july-2026/v3/1.0-pm-(ipte)-hilux-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hilux-bev",
+   "brand": "Toyota",
+   "model": "Hilux",
+   "variant": "D/Cab BEV 4x4",
+   "photo": "photos/toyota-hilux-bev.jpg",
+   "price": 226300,
+   "insured": 225000,
+   "roadTax": 160,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "电动 EV · 144 kW\n\n西马 Individual Private：\nSelling Price RM225,740.00\nPuspakom RM50\n路税 RM160.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM226,300 · 保额 RM225,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hilux Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/hilux-bev/april-2026/hilux-bev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Hilux Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/hilux-bev/march-2026/v2/1.0-pm-(ipte-cpte)-hilux-bev-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-bz4x",
+   "brand": "Toyota",
+   "model": "bZ4X",
+   "variant": "",
+   "photo": "photos/toyota-bz4x.jpg",
+   "price": 220000,
+   "insured": 219000,
+   "roadTax": 200,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "电动 EV · 167 kW\n\n西马 Individual Private：\nSelling Price RM219,400.00\nPuspakom RM50\n路税 RM200.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM220,000 · 保额 RM219,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota bZ4X Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/bz4x/march-2026/bz4x-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota bZ4X Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/bz4x/march-2026/1.0-pm-bz4x-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-urban-cruiser",
+   "brand": "Toyota",
+   "model": "Urban Cruiser",
+   "variant": "",
+   "photo": "photos/toyota-urban-cruiser.jpg",
+   "price": 198000,
+   "insured": 197000,
+   "roadTax": 120,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "电动 EV · 128 kW\n\n西马 Individual Private：\nSelling Price RM197,480.00\nPuspakom RM50\n路税 RM120.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM198,000 · 保额 RM197,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Urban Cruiser Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/urban-cruiser/march-2026/urban-cruiser-bev-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Urban Cruiser Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/urban-cruiser/march-2026/1.0-pm-urban-cruiser-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-vellfire-25",
+   "brand": "Toyota",
+   "model": "Vellfire",
+   "variant": "2.5 AT",
+   "photo": "photos/toyota-vellfire.jpg",
+   "price": 448000,
+   "insured": 446000,
+   "roadTax": 835.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,494 cc 汽油\n\n西马 Individual Private：\nSelling Price RM446,764.80\nPuspakom RM50\n路税 RM835.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM448,000 · 保额 RM446,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Vellfire Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/alphard-and-vellfire/november-2026/vellfire-alphard-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Vellfire Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/vellfire/august-2026/1.0-pm-toyota-vellfire-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-vellfire-hev",
+   "brand": "Toyota",
+   "model": "Vellfire",
+   "variant": "2.5 HEV Executive Lounge",
+   "photo": "photos/toyota-vellfire.jpg",
+   "price": 549900,
+   "insured": 548000,
+   "roadTax": 829.6,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,487 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM548,670.40\nPuspakom RM50\n路税 RM829.60 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM549,900 · 保额 RM548,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Vellfire Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/alphard-and-vellfire/november-2026/vellfire-alphard-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Vellfire Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/vellfire/august-2026/1.0-pm-toyota-vellfire-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-alphard",
+   "brand": "Toyota",
+   "model": "Alphard",
+   "variant": "2.4T Executive Lounge",
+   "photo": "photos/toyota-alphard.jpg",
+   "price": 548000,
+   "insured": 547000,
+   "roadTax": 754.4,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,393 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM546,845.60\nPuspakom RM50\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM548,000 · 保额 RM547,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Alphard Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/alphard-and-vellfire/november-2026/vellfire-alphard-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota Alphard Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/alphard/august-2026/1.0-pm-toyota-alphard-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-gr86-mt",
+   "brand": "Toyota",
+   "model": "GR86",
+   "variant": "2.4 M/T",
+   "photo": "photos/toyota-gr86.jpg",
+   "price": 296000,
+   "insured": 295000,
+   "roadTax": 767,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,387 cc 汽油\n\n西马 Individual Private：\nSelling Price RM294,833.00\nPuspakom RM50\n路税 RM767.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM296,000 · 保额 RM295,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota GR86 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/gr-86/v2/gr86-brochure.pdf"
+    },
+    {
+     "name": "Toyota GR86 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/gr-86/august-2026/1.0-pm(ip)-gr86-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-gr86-at",
+   "brand": "Toyota",
+   "model": "GR86",
+   "variant": "2.4 A/T",
+   "photo": "photos/toyota-gr86.jpg",
+   "price": 306000,
+   "insured": 305000,
+   "roadTax": 767,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,387 cc 汽油\n\n西马 Individual Private：\nSelling Price RM304,833.00\nPuspakom RM50\n路税 RM767.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM306,000 · 保额 RM305,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota GR86 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/gr-86/v2/gr86-brochure.pdf"
+    },
+    {
+     "name": "Toyota GR86 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/gr-86/august-2026/1.0-pm(ip)-gr86-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-grcorolla-mt",
+   "brand": "Toyota",
+   "model": "GR Corolla",
+   "variant": "1.6T M/T",
+   "photo": "photos/toyota-gr-corolla.jpg",
+   "price": 368950,
+   "insured": 368000,
+   "roadTax": 207.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM368,342.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM368,950 · 保额 RM368,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota GR Corolla Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/gr-corolla/january-2026/v3/GR-Corolla-Brochure.pdf"
+    },
+    {
+     "name": "Toyota GR Corolla Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/gr-corolla/jan-2026/1.0-pm(ip)-gr-corolla-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-grcorolla-at",
+   "brand": "Toyota",
+   "model": "GR Corolla",
+   "variant": "1.6T A/T",
+   "photo": "photos/toyota-gr-corolla.jpg",
+   "price": 378950,
+   "insured": 378000,
+   "roadTax": 207.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM378,342.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM378,950 · 保额 RM378,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota GR Corolla Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/gr-corolla/january-2026/v3/GR-Corolla-Brochure.pdf"
+    },
+    {
+     "name": "Toyota GR Corolla Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/gr-corolla/jan-2026/1.0-pm(ip)-gr-corolla-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-gryaris-mt",
+   "brand": "Toyota",
+   "model": "GR Yaris",
+   "variant": "1.6 M/T",
+   "photo": "photos/toyota-gr-yaris.jpg",
+   "price": 315600,
+   "insured": 315000,
+   "roadTax": 207.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM314,992.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM315,600 · 保额 RM315,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota GR Yaris Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/gr-yaris/october-2026/gr-yaris-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota GR Yaris Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/gr-yaris/march-2026/1.0-pm(ip)-gr-yaris-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-gryaris-at",
+   "brand": "Toyota",
+   "model": "GR Yaris",
+   "variant": "1.6 A/T",
+   "photo": "photos/toyota-gr-yaris.jpg",
+   "price": 325600,
+   "insured": 325000,
+   "roadTax": 207.2,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM324,992.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM325,600 · 保额 RM325,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota GR Yaris Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/gr-yaris/october-2026/gr-yaris-e-brochure.pdf"
+    },
+    {
+     "name": "Toyota GR Yaris Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/gr-yaris/march-2026/1.0-pm(ip)-gr-yaris-price-list.pdf"
+    }
+   ]
+  },
+  {
+   "id": "toyota-hiace-slwb",
+   "brand": "Toyota",
+   "model": "Hiace",
+   "variant": "SLWB 2.8D AT Window Van",
+   "photo": "photos/toyota-hiace-slwb.jpg",
+   "price": 172000,
+   "insured": 170000,
+   "roadTax": 1248,
+   "reg": 300,
+   "plate": 0,
+   "insp": 50,
+   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM170,352.00\nPuspakom RM50\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM172,000 · 保额 RM170,000\n公司名下注册费 RM500",
+   "brochures": [
+    {
+     "name": "Toyota Hiace Brochure",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/model-brochures/brochures/new-hiace/june-2025/Hiace-eBrochure.pdf"
+    },
+    {
+     "name": "Toyota Hiace Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/all-new-hiace/september-2026/v2/1.0-pm-(ipte)(cpte)-hiace-slwb.pdf"
+    }
+   ]
+  }
+ ]
+}
