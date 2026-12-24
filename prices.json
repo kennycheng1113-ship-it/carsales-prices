@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25c",
+ "version": "2026-12-25d",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -2207,6 +2207,417 @@
      "url": "https://www.perodua.com.my/files/Traz_Brochure.pdf"
     }
    ]
+  },
+  {
+   "id": "proton-saga-std",
+   "brand": "Proton",
+   "model": "Saga",
+   "variant": "1.5 Standard",
+   "price": 38990,
+   "insured": 39000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton Saga Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/40ehguyc/all-new-saga-leaflet.pdf"
+    },
+    {
+     "name": "Proton Saga Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/ip4lyxes/all-new-proton-saga-pricelist_pm.pdf"
+    }
+   ],
+   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM38,990\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM39,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-saga-exe",
+   "brand": "Proton",
+   "model": "Saga",
+   "variant": "1.5 Executive",
+   "price": 44990,
+   "insured": 45000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton Saga Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/40ehguyc/all-new-saga-leaflet.pdf"
+    },
+    {
+     "name": "Proton Saga Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/ip4lyxes/all-new-proton-saga-pricelist_pm.pdf"
+    }
+   ],
+   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM44,990\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM45,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-saga-pre",
+   "brand": "Proton",
+   "model": "Saga",
+   "variant": "1.5 Premium",
+   "price": 49990,
+   "insured": 50000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton Saga Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/40ehguyc/all-new-saga-leaflet.pdf"
+    },
+    {
+     "name": "Proton Saga Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/ip4lyxes/all-new-proton-saga-pricelist_pm.pdf"
+    }
+   ],
+   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM49,990\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM50,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-s70-lite",
+   "brand": "Proton",
+   "model": "S70",
+   "variant": "1.5 Lite",
+   "price": 59800,
+   "insured": 60000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 3000,
+   "brochures": [
+    {
+     "name": "Proton S70 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/4crprdug/2026-protons70_combine_brochure_sd.pdf"
+    },
+    {
+     "name": "Proton S70 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/wzjbgkbt/proton-s70mc2_pm_22092026.pdf"
+    }
+   ],
+   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM59,800\n介绍价优惠 RM3,000 → RM56,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM60,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-s70-prime",
+   "brand": "Proton",
+   "model": "S70",
+   "variant": "1.5 Prime",
+   "price": 62800,
+   "insured": 63000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 3000,
+   "brochures": [
+    {
+     "name": "Proton S70 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/4crprdug/2026-protons70_combine_brochure_sd.pdf"
+    },
+    {
+     "name": "Proton S70 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/wzjbgkbt/proton-s70mc2_pm_22092026.pdf"
+    }
+   ],
+   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM62,800\n介绍价优惠 RM3,000 → RM59,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM63,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-s70rs-pre",
+   "brand": "Proton",
+   "model": "S70 RS",
+   "variant": "1.5TD Premium",
+   "price": 80800,
+   "insured": 81000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 5000,
+   "brochures": [
+    {
+     "name": "Proton S70 RS Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/jypbvvjm/2027-protons70rs-brochure.pdf"
+    },
+    {
+     "name": "Proton S70 RS Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3lxaxh4u/pm-2027-proton-s70-rs-pricelist-01122026.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo\n\n西马 Individual Private：\nOTR (没保险) RM80,800\n介绍价优惠 RM5,000 → RM75,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM81,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-s70rs-sl",
+   "brand": "Proton",
+   "model": "S70 RS",
+   "variant": "1.5TD Sportline",
+   "price": 84800,
+   "insured": 85000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 5000,
+   "brochures": [
+    {
+     "name": "Proton S70 RS Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/jypbvvjm/2027-protons70rs-brochure.pdf"
+    },
+    {
+     "name": "Proton S70 RS Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3lxaxh4u/pm-2027-proton-s70-rs-pricelist-01122026.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo\n\n西马 Individual Private：\nOTR (没保险) RM84,800\n介绍价优惠 RM5,000 → RM79,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM85,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x50-exe",
+   "brand": "Proton",
+   "model": "X50",
+   "variant": "1.5TD Executive",
+   "price": 89800,
+   "insured": 90000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton X50 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/axmbrvrf/all-new-proton-x50-leaflet.pdf"
+    },
+    {
+     "name": "Proton X50 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/mi4dqgcv/all-new-proton-x50-pricelist_pm.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM89,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM90,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x50-pre",
+   "brand": "Proton",
+   "model": "X50",
+   "variant": "1.5TD Premium",
+   "price": 101800,
+   "insured": 102000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton X50 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/axmbrvrf/all-new-proton-x50-leaflet.pdf"
+    },
+    {
+     "name": "Proton X50 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/mi4dqgcv/all-new-proton-x50-pricelist_pm.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM101,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM102,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x50-flag",
+   "brand": "Proton",
+   "model": "X50",
+   "variant": "1.5TD Flagship",
+   "price": 113300,
+   "insured": 113000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton X50 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/axmbrvrf/all-new-proton-x50-leaflet.pdf"
+    },
+    {
+     "name": "Proton X50 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/mi4dqgcv/all-new-proton-x50-pricelist_pm.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM113,300\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM113,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x50se",
+   "brand": "Proton",
+   "model": "X50",
+   "variant": "Sport Edition",
+   "price": 100300,
+   "insured": 101000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton X50 SE Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/cqklceii/x50-se_leaflet_hd.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo SUV · 介绍价（Sport Edition Exclusive Package 另加 RM1,999）\n\n西马 Individual Private：\nOTR (没保险) RM100,300\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM101,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x70-exe",
+   "brand": "Proton",
+   "model": "X70",
+   "variant": "1.5TD Executive",
+   "price": 106800,
+   "insured": 107000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton X70 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/egudkist/2026-proton-x70-brochure.pdf"
+    },
+    {
+     "name": "Proton X70 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/y52ki4nr/pm_pricelist-2026-proton-x70-28-jan.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM106,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM107,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x70-pre",
+   "brand": "Proton",
+   "model": "X70",
+   "variant": "1.5TD Premium",
+   "price": 119800,
+   "insured": 120000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 0,
+   "brochures": [
+    {
+     "name": "Proton X70 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/egudkist/2026-proton-x70-brochure.pdf"
+    },
+    {
+     "name": "Proton X70 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/y52ki4nr/pm_pricelist-2026-proton-x70-28-jan.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM119,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM120,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x90-lite",
+   "brand": "Proton",
+   "model": "X90",
+   "variant": "1.5TD Lite",
+   "price": 106800,
+   "insured": 107000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 7000,
+   "brochures": [
+    {
+     "name": "Proton X90 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzkpxp31/2026-proton-x90-leaflet.pdf"
+    },
+    {
+     "name": "Proton X90 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzlh4qil/pm_pricelist-2026-proton-x90-11-mar.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM106,800\n介绍价优惠 RM7,000 → RM99,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM107,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x90-prime",
+   "brand": "Proton",
+   "model": "X90",
+   "variant": "1.5TD Prime",
+   "price": 116800,
+   "insured": 117000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 7000,
+   "brochures": [
+    {
+     "name": "Proton X90 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzkpxp31/2026-proton-x90-leaflet.pdf"
+    },
+    {
+     "name": "Proton X90 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzlh4qil/pm_pricelist-2026-proton-x90-11-mar.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM116,800\n介绍价优惠 RM7,000 → RM109,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM117,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "proton-x90-primex",
+   "brand": "Proton",
+   "model": "X90",
+   "variant": "1.5TD Prime X",
+   "price": 122800,
+   "insured": 123000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "rebate": 7000,
+   "brochures": [
+    {
+     "name": "Proton X90 Brochure",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzkpxp31/2026-proton-x90-leaflet.pdf"
+    },
+    {
+     "name": "Proton X90 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzlh4qil/pm_pricelist-2026-proton-x90-11-mar.pdf"
+    }
+   ],
+   "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM122,800\n介绍价优惠 RM7,000 → RM115,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM123,000\n公司名下注册费 RM500"
   }
  ]
 }
