@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25",
+ "version": "2026-12-25b",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -1265,6 +1265,446 @@
      "name": "Toyota Hiace Price List (Semenanjung)",
      "type": "application/pdf",
      "url": "https://www.toyota.com.my/content/dam/malaysia/price-list-maintenance-packages/all-new-hiace/september-2026/v2/1.0-pm-(ipte)(cpte)-hiace-slwb.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-city-15e",
+   "brand": "Honda",
+   "model": "City",
+   "variant": "1.5L E",
+   "price": 89900,
+   "insured": 89000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM89,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/ebdaa8e1216c46f1dd8f37204c46eb0561c589eb15833.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-city-15v",
+   "brand": "Honda",
+   "model": "City",
+   "variant": "1.5L V",
+   "price": 94900,
+   "insured": 94000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM94,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/ebdaa8e1216c46f1dd8f37204c46eb0561c589eb15833.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-city-15rs",
+   "brand": "Honda",
+   "model": "City",
+   "variant": "1.5L RS",
+   "price": 99900,
+   "insured": 99000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM99,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/ebdaa8e1216c46f1dd8f37204c46eb0561c589eb15833.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-city-ehev-rs",
+   "brand": "Honda",
+   "model": "City",
+   "variant": "1.5L e:HEV RS",
+   "price": 111900,
+   "insured": 111000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM111,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/ebdaa8e1216c46f1dd8f37204c46eb0561c589eb15833.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-cityhb-15v",
+   "brand": "Honda",
+   "model": "City Hatchback",
+   "variant": "1.5L V",
+   "price": 95900,
+   "insured": 95000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM95,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Hatchback Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/5920397786050504d2624489b32d5a2f84eaf10028107.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-cityhb-15rs",
+   "brand": "Honda",
+   "model": "City Hatchback",
+   "variant": "1.5L RS",
+   "price": 100900,
+   "insured": 100000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM100,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Hatchback Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/5920397786050504d2624489b32d5a2f84eaf10028107.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-cityhb-ehev-rs",
+   "brand": "Honda",
+   "model": "City Hatchback",
+   "variant": "1.5L e:HEV RS",
+   "price": 112900,
+   "insured": 112000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM112,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda City Hatchback Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/5920397786050504d2624489b32d5a2f84eaf10028107.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-civic-15rs",
+   "brand": "Honda",
+   "model": "Civic",
+   "variant": "1.5L RS",
+   "price": 149900,
+   "insured": 149000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM149,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda Civic Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-12/735924fbf0033088142388367475b4bdd29f1f2c55447.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-civic-ehev-rs",
+   "brand": "Honda",
+   "model": "Civic",
+   "variant": "2.0L e:HEV RS",
+   "price": 167900,
+   "insured": 167000,
+   "roadTax": 376.5,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM167,900（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda Civic Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-12/735924fbf0033088142388367475b4bdd29f1f2c55447.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-crv-15v",
+   "brand": "Honda",
+   "model": "CR-V",
+   "variant": "1.5L V",
+   "price": 181900,
+   "insured": 181000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM181,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda CR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/d29259926808486610f34bbb0a85ce764f965d3020441.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-crv-ehev-e",
+   "brand": "Honda",
+   "model": "CR-V",
+   "variant": "2.0L e:HEV E",
+   "price": 178200,
+   "insured": 178000,
+   "roadTax": 376.5,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM178,200（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda CR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/d29259926808486610f34bbb0a85ce764f965d3020441.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-crv-ehev-rs",
+   "brand": "Honda",
+   "model": "CR-V",
+   "variant": "2.0L e:HEV RS",
+   "price": 195900,
+   "insured": 195000,
+   "roadTax": 376.5,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM195,900（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda CR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/d29259926808486610f34bbb0a85ce764f965d3020441.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-hrv-15s",
+   "brand": "Honda",
+   "model": "HR-V",
+   "variant": "1.5L S",
+   "price": 115900,
+   "insured": 115000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM115,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda HR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-11/5b143921a03dacc60e60c504e22c23abe89feabd49428.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-hrv-15te",
+   "brand": "Honda",
+   "model": "HR-V",
+   "variant": "1.5L T E",
+   "price": 130900,
+   "insured": 130000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM130,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda HR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-11/5b143921a03dacc60e60c504e22c23abe89feabd49428.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-hrv-15tv",
+   "brand": "Honda",
+   "model": "HR-V",
+   "variant": "1.5L T V",
+   "price": 137900,
+   "insured": 137000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM137,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda HR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-11/5b143921a03dacc60e60c504e22c23abe89feabd49428.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-hrv-ehev-rs",
+   "brand": "Honda",
+   "model": "HR-V",
+   "variant": "1.5L e:HEV RS",
+   "price": 143900,
+   "insured": 143000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM143,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda HR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-11/5b143921a03dacc60e60c504e22c23abe89feabd49428.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-wrv-15e",
+   "brand": "Honda",
+   "model": "WR-V",
+   "variant": "1.5L E",
+   "price": 94900,
+   "insured": 94000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM94,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda WR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/a534a8a02d8769faf758103c634de02369b7d01e60791.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-wrv-15v",
+   "brand": "Honda",
+   "model": "WR-V",
+   "variant": "1.5L V",
+   "price": 98900,
+   "insured": 98000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM98,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda WR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/a534a8a02d8769faf758103c634de02369b7d01e60791.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-wrv-15rs",
+   "brand": "Honda",
+   "model": "WR-V",
+   "variant": "1.5L RS",
+   "price": 104900,
+   "insured": 104000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM104,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda WR-V Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-10/a534a8a02d8769faf758103c634de02369b7d01e60791.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-type-r",
+   "brand": "Honda",
+   "model": "Civic Type R",
+   "variant": "2.0L Turbo",
+   "price": 399900,
+   "insured": 399000,
+   "roadTax": 378,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2.0L VTEC Turbo · 6MT\n\n西马 Individual Private：\nOTR (没保险) RM399,900（Honda 官网）\n路税约 RM378.00 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda Civic Type R Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2023-09/2d0dd4ebe368dc06749810ee0c088aa50cb4074552697.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-en1",
+   "brand": "Honda",
+   "model": "e:N1",
+   "variant": "EV",
+   "price": 150060,
+   "insured": 150000,
+   "roadTax": 160,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "纯电 EV · 150 kW\n\n西马 Individual Private：\nOTR (没保险) RM150,060（Honda 官网）\n路税约 RM160.00 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda e:N1 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2025-05/c82354af5074e4fdbc9b7cae37af48ef6a0648de79408.pdf"
+    }
+   ]
+  },
+  {
+   "id": "honda-prelude",
+   "brand": "Honda",
+   "model": "Prelude",
+   "variant": "2.0L e:HEV",
+   "price": 278000,
+   "insured": 278000,
+   "roadTax": 376.5,
+   "reg": 300,
+   "plate": 0,
+   "insp": 0,
+   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM278,000（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Honda Prelude Brochure",
+     "type": "application/pdf",
+     "url": "https://www.honda.com.my/asset/pixelvault/2026-12/0dcba71456195ac6a08592698b27b8b132a65e03680.pdf"
     }
    ]
   }
