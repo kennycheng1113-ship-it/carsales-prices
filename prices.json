@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25d",
+ "version": "2026-12-25e",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -2618,6 +2618,581 @@
     }
    ],
    "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM122,800\n介绍价优惠 RM7,000 → RM115,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM123,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "mazda-m3-15",
+   "brand": "Mazda",
+   "model": "Mazda3",
+   "variant": "1.5G High Plus",
+   "price": 120620,
+   "insured": 120000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda Mazda3 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda3_Brochure.pdf"
+    },
+    {
+     "name": "Mazda Mazda3 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda3_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,496 cc · Sedan / Liftback · 日本原装\n\n西马 Individual Private：\nSelling Price RM119,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM120,620.00 · 保额 RM120,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-m3-20",
+   "brand": "Mazda",
+   "model": "Mazda3",
+   "variant": "2.0 High Plus",
+   "price": 166059,
+   "insured": 165000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda Mazda3 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda3_Brochure.pdf"
+    },
+    {
+     "name": "Mazda Mazda3 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda3_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · Sedan / Liftback · 日本原装\n\n西马 Individual Private：\nSelling Price RM164,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM166,059.00 · 保额 RM165,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-m3-20sv",
+   "brand": "Mazda",
+   "model": "Mazda3",
+   "variant": "2.0 Liftback High Plus Black SV",
+   "price": 175059,
+   "insured": 174000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda Mazda3 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda3_Brochure.pdf"
+    },
+    {
+     "name": "Mazda Mazda3 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda3_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 日本原装\n\n西马 Individual Private：\nSelling Price RM173,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM175,059.00 · 保额 RM174,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-mx5-at",
+   "brand": "Mazda",
+   "model": "MX-5 RF",
+   "variant": "2.0 RF (Auto)",
+   "price": 296154,
+   "insured": 295000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 75,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda MX-5 RF Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_MX-5RF_Brochure.pdf"
+    },
+    {
+     "name": "Mazda MX-5 RF Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaMX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 日本原装 · 保额估计\n\n西马 Individual Private：\nSelling Price RM295,000\n车牌 RM75 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM296,154.00 · 保额 RM295,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-mx5-mt",
+   "brand": "Mazda",
+   "model": "MX-5 RF",
+   "variant": "2.0 RF (Manual)",
+   "price": 294154,
+   "insured": 293000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 75,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda MX-5 RF Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_MX-5RF_Brochure.pdf"
+    },
+    {
+     "name": "Mazda MX-5 RF Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaMX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 日本原装 · 手排 · 保额估计\n\n西马 Individual Private：\nSelling Price RM293,000\n车牌 RM75 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM294,154.00 · 保额 RM293,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx30-h",
+   "brand": "Mazda",
+   "model": "CX-30",
+   "variant": "2.0G High",
+   "price": 133819,
+   "insured": 130000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-30 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-30_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-30 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX30_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 含配件 RM3,410 · Premium 颜色 +RM2,000\n\n西马 Individual Private：\nSelling Price RM129,300 + 配件 RM3,410\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM133,819.00 · 保额 RM130,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx30-hp",
+   "brand": "Mazda",
+   "model": "CX-30",
+   "variant": "2.0G 2WD High+",
+   "price": 141819,
+   "insured": 138000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-30 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-30_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-30 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX30_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 含配件 RM3,410 · Premium 颜色 +RM2,000\n\n西马 Individual Private：\nSelling Price RM137,300 + 配件 RM3,410\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM141,819.00 · 保额 RM138,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx30-hpp",
+   "brand": "Mazda",
+   "model": "CX-30",
+   "variant": "2.0G 2WD High+P",
+   "price": 149819,
+   "insured": 146000,
+   "roadTax": 379,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-30 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-30_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-30 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX30_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · Sunroof · 含配件 RM3,410 · Premium 颜色 +RM2,000\n\n西马 Individual Private：\nSelling Price RM145,300 + 配件 RM3,410\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM149,819.00 · 保额 RM146,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx5-20m",
+   "brand": "Mazda",
+   "model": "CX-5",
+   "variant": "2.0G 2WD Mid",
+   "price": 138529.2,
+   "insured": 135000,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-5 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-5_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 含配件 RM3,060\n\n西马 Individual Private：\nSelling Price RM134,300 + 配件 RM3,060\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM439.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM138,529.20 · 保额 RM135,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx5-20h",
+   "brand": "Mazda",
+   "model": "CX-5",
+   "variant": "2.0G 2WD High",
+   "price": 153629.2,
+   "insured": 147000,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-5 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-5_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "1,998 cc · 含配件 RM6,160 · Premium 颜色 +RM3,300\n\n西马 Individual Private：\nSelling Price RM146,300 + 配件 RM6,160\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM439.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM153,629.20 · 保额 RM147,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx5-25h",
+   "brand": "Mazda",
+   "model": "CX-5",
+   "variant": "2.5G 2WD High",
+   "price": 171120.4,
+   "insured": 164000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-5 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-5_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · 含配件 RM6,160 · Premium 颜色 +RM3,300\n\n西马 Individual Private：\nSelling Price RM163,400 + 配件 RM6,160\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM171,120.40 · 保额 RM164,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx5-25awd",
+   "brand": "Mazda",
+   "model": "CX-5",
+   "variant": "2.5G AWD High T/C",
+   "price": 169920.4,
+   "insured": 166000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-5 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-5_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc Turbo · 2025 年份 · 含配件 RM3,160 · Premium 颜色 +RM3,300\n\n西马 Individual Private：\nSelling Price RM165,200 + 配件 RM3,160\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM169,920.40 · 保额 RM166,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-ncx5-h",
+   "brand": "Mazda",
+   "model": "All-New CX-5",
+   "variant": "2.5G High",
+   "price": 171510.4,
+   "insured": 170000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda All-New CX-5 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/AllNew_Mazda_CX-5_Brochure.pdf"
+    },
+    {
+     "name": "Mazda All-New CX-5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/AllNew_MazdaCX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · Panoramic Sunroof · 日本原装\n\n西马 Individual Private：\nSelling Price RM169,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM171,510.40 · 保额 RM170,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-ncx5-hnr",
+   "brand": "Mazda",
+   "model": "All-New CX-5",
+   "variant": "2.5G High (No Sunroof)",
+   "price": 168510.4,
+   "insured": 167000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda All-New CX-5 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/AllNew_Mazda_CX-5_Brochure.pdf"
+    },
+    {
+     "name": "Mazda All-New CX-5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/AllNew_MazdaCX5_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · 日本原装\n\n西马 Individual Private：\nSelling Price RM166,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM168,510.40 · 保额 RM167,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx8-m",
+   "brand": "Mazda",
+   "model": "CX-8",
+   "variant": "2.5G 2WD Mid",
+   "price": 167960.4,
+   "insured": 164000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-8 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-8_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM163,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM167,960.40 · 保额 RM164,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx8-h",
+   "brand": "Mazda",
+   "model": "CX-8",
+   "variant": "2.5G 2WD High",
+   "price": 173960.4,
+   "insured": 170000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-8 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-8_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM169,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM173,960.40 · 保额 RM170,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx8-hp",
+   "brand": "Mazda",
+   "model": "CX-8",
+   "variant": "2.5G 2WD High Plus",
+   "price": 188960.4,
+   "insured": 185000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-8 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-8_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM184,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM188,960.40 · 保额 RM185,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx8-awd",
+   "brand": "Mazda",
+   "model": "CX-8",
+   "variant": "2.5G AWD High Plus T/C",
+   "price": 203960.4,
+   "insured": 200000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-8 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-8_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc Turbo · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM199,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM203,960.40 · 保额 RM200,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx8-22d",
+   "brand": "Mazda",
+   "model": "CX-8",
+   "variant": "2.2D 2WD High Plus",
+   "price": 195722.8,
+   "insured": 192000,
+   "roadTax": 592.8,
+   "reg": 300,
+   "plate": 80,
+   "insp": 300,
+   "brochures": [
+    {
+     "name": "Mazda CX-8 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-8_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,191 cc Diesel · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM191,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM592.80 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM195,722.80 · 保额 RM192,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx60-25",
+   "brand": "Mazda",
+   "model": "CX-60",
+   "variant": "2.5G 2WD High",
+   "price": 200510.4,
+   "insured": 199000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda CX-60 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-60_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-60 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX60_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc · 日本原装\n\n西马 Individual Private：\nSelling Price RM198,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM200,510.40 · 保额 RM199,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx60-33",
+   "brand": "Mazda",
+   "model": "CX-60",
+   "variant": "3.3G M Hybrid AWD",
+   "price": 252872.8,
+   "insured": 250000,
+   "roadTax": 2092.8,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda CX-60 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-60_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-60 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX60_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "3,283 cc Mild Hybrid · 日本原装\n\n西马 Individual Private：\nSelling Price RM250,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM2092.80 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM252,872.80 · 保额 RM250,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-cx80-phev",
+   "brand": "Mazda",
+   "model": "CX-80",
+   "variant": "2.5G PHEV AWD",
+   "price": 286610.4,
+   "insured": 285000,
+   "roadTax": 830.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda CX-80 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_CX-80_Brochure.pdf"
+    },
+    {
+     "name": "Mazda CX-80 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX80_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,488 cc PHEV · 日本原装\n\n西马 Individual Private：\nSelling Price RM285,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM286,610.40 · 保额 RM285,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "mazda-bt50",
+   "brand": "Mazda",
+   "model": "BT-50",
+   "variant": "3.0D High Plus DCab (AT)",
+   "price": 140418.4,
+   "insured": 138000,
+   "roadTax": 1638.4,
+   "reg": 300,
+   "plate": 80,
+   "insp": 350,
+   "brochures": [
+    {
+     "name": "Mazda BT-50 Brochure",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/Brochure/Mazda_BT-50_Brochure.pdf"
+    },
+    {
+     "name": "Mazda BT-50 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda_BT50_Price%28W%29.pdf"
+    }
+   ],
+   "notes": "2,999 cc Diesel · Pickup\n\n西马 Individual Private：\nSelling Price RM138,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM1638.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM140,418.40 · 保额 RM138,000\n公司名下注册费 RM500，路税加倍"
   }
  ]
 }
