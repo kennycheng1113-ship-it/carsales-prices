@@ -1,10 +1,10 @@
 {
- "version": "2026-12-24",
+ "version": "2026-12-25",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
    "id": "emas5-prime",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 5",
    "variant": "Prime",
    "photo": "photos/emas5-prime.png",
@@ -31,7 +31,7 @@
   },
   {
    "id": "emas5-premium",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 5",
    "variant": "Premium",
    "photo": "photos/emas5-premium.png",
@@ -58,7 +58,7 @@
   },
   {
    "id": "emas7-prime",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 7",
    "variant": "Prime",
    "photo": "photos/emas7-prime.png",
@@ -83,7 +83,7 @@
   },
   {
    "id": "emas7-premium",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 7",
    "variant": "Premium",
    "photo": "photos/emas7-premium.png",
@@ -108,7 +108,7 @@
   },
   {
    "id": "emas7-premiumplus",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 7",
    "variant": "Premium Plus",
    "photo": "photos/emas7-premiumplus.png",
@@ -133,7 +133,7 @@
   },
   {
    "id": "emas7phev-prime",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 7 PHEV",
    "variant": "Prime",
    "photo": "photos/phev-prime.png",
@@ -160,7 +160,7 @@
   },
   {
    "id": "emas7phev-premium",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 7 PHEV",
    "variant": "Premium",
    "photo": "photos/phev-premium.png",
@@ -187,7 +187,7 @@
   },
   {
    "id": "emas7phev-premiumplus",
-   "brand": "Proton",
+   "brand": "e.MAS",
    "model": "e.MAS 7 PHEV",
    "variant": "Premium Plus",
    "photo": "photos/phev-premiumplus.png",
