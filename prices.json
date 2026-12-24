@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25b",
+ "version": "2026-12-25c",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -1705,6 +1705,506 @@
      "name": "Honda Prelude Brochure",
      "type": "application/pdf",
      "url": "https://www.honda.com.my/asset/pixelvault/2026-12/0dcba71456195ac6a08592698b27b8b132a65e03680.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-axia-e",
+   "brand": "Perodua",
+   "model": "Axia",
+   "variant": "1.0 E",
+   "price": 22000,
+   "insured": 22000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM22,000（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Axia Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Axia_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-axia-g",
+   "brand": "Perodua",
+   "model": "Axia",
+   "variant": "1.0 G",
+   "price": 33900,
+   "insured": 33000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM33,900（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Axia Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Axia_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-axia-x",
+   "brand": "Perodua",
+   "model": "Axia",
+   "variant": "1.0 X",
+   "price": 38500,
+   "insured": 38000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM38,500（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Axia Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Axia_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-axia-se",
+   "brand": "Perodua",
+   "model": "Axia",
+   "variant": "1.0 SE",
+   "price": 43000,
+   "insured": 43000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM43,000（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Axia Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Axia_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-axia-av",
+   "brand": "Perodua",
+   "model": "Axia",
+   "variant": "1.0 AV",
+   "price": 49000,
+   "insured": 49000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM49,000（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Axia Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Axia_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-bezza-gm",
+   "brand": "Perodua",
+   "model": "Bezza",
+   "variant": "1.0 G (Manual)",
+   "price": 34580,
+   "insured": 34000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油 · 手排\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM34,580（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Bezza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Bezza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-bezza-ga",
+   "brand": "Perodua",
+   "model": "Bezza",
+   "variant": "1.0 G (Auto)",
+   "price": 36580,
+   "insured": 36000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM36,580（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Bezza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Bezza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-bezza-x",
+   "brand": "Perodua",
+   "model": "Bezza",
+   "variant": "1.3 X",
+   "price": 43980,
+   "insured": 43000,
+   "roadTax": 70,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.3L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM43,980（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Bezza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Bezza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-bezza-av",
+   "brand": "Perodua",
+   "model": "Bezza",
+   "variant": "1.3 AV",
+   "price": 49980,
+   "insured": 49000,
+   "roadTax": 70,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.3L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM49,980（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Bezza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Bezza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-myvi-13g-nopsda",
+   "brand": "Perodua",
+   "model": "Myvi",
+   "variant": "1.3 G (Without PSDA)",
+   "price": 46500,
+   "insured": 46000,
+   "roadTax": 70,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.3L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM46,500（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Myvi Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Myvi_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-myvi-13g",
+   "brand": "Perodua",
+   "model": "Myvi",
+   "variant": "1.3 G",
+   "price": 48500,
+   "insured": 48000,
+   "roadTax": 70,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.3L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM48,500（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Myvi Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Myvi_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-myvi-15x",
+   "brand": "Perodua",
+   "model": "Myvi",
+   "variant": "1.5 X",
+   "price": 50900,
+   "insured": 50000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM50,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Myvi Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Myvi_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-myvi-15h",
+   "brand": "Perodua",
+   "model": "Myvi",
+   "variant": "1.5 H",
+   "price": 54900,
+   "insured": 54000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM54,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Myvi Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Myvi_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-myvi-15av",
+   "brand": "Perodua",
+   "model": "Myvi",
+   "variant": "1.5 AV",
+   "price": 59900,
+   "insured": 59000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM59,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Myvi Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Myvi_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-ativa-x",
+   "brand": "Perodua",
+   "model": "Ativa",
+   "variant": "1.0T X",
+   "price": 62500,
+   "insured": 62000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L Turbo\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM62,500（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Ativa Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Ativa_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-ativa-h",
+   "brand": "Perodua",
+   "model": "Ativa",
+   "variant": "1.0T H",
+   "price": 67300,
+   "insured": 67000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L Turbo · Metallic（Special Metallic +RM500）\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM67,300（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Ativa Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Ativa_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-ativa-av",
+   "brand": "Perodua",
+   "model": "Ativa",
+   "variant": "1.0T AV",
+   "price": 72600,
+   "insured": 72000,
+   "roadTax": 20,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.0L Turbo · Metallic（Special Metallic +RM500 / 2-Tone +RM800）\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM72,600（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Ativa Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Ativa_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-aruz-15x",
+   "brand": "Perodua",
+   "model": "Aruz",
+   "variant": "1.5 X",
+   "price": 68900,
+   "insured": 68000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · 7 人座\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM68,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Aruz Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Aruz_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-aruz-15av",
+   "brand": "Perodua",
+   "model": "Aruz",
+   "variant": "1.5 AV",
+   "price": 73900,
+   "insured": 73000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · 7 人座\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM73,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Aruz Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Aruz_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-alza-x",
+   "brand": "Perodua",
+   "model": "Alza",
+   "variant": "1.5 X",
+   "price": 62500,
+   "insured": 62000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · 7 人座 MPV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM62,500（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Alza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Alza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-alza-h",
+   "brand": "Perodua",
+   "model": "Alza",
+   "variant": "1.5 H",
+   "price": 68000,
+   "insured": 68000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · 7 人座 MPV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM68,000（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Alza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Alza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-alza-av",
+   "brand": "Perodua",
+   "model": "Alza",
+   "variant": "1.5 AV",
+   "price": 75500,
+   "insured": 75000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 · 7 人座 MPV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM75,500（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Alza Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Alza_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-traz-x",
+   "brand": "Perodua",
+   "model": "Traz",
+   "variant": "1.5 X",
+   "price": 76100,
+   "insured": 76000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 SUV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM76,100（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Traz Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Traz_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-traz-h",
+   "brand": "Perodua",
+   "model": "Traz",
+   "variant": "1.5 H",
+   "price": 81100,
+   "insured": 81000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 SUV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM81,100（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Traz Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Traz_Brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "perodua-traz-h2t",
+   "brand": "Perodua",
+   "model": "Traz",
+   "variant": "1.5 H 2-Tone",
+   "price": 82000,
+   "insured": 82000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 0,
+   "insp": 0,
+   "notes": "1.5L 汽油 SUV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM82,000（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "brochures": [
+    {
+     "name": "Perodua Traz Brochure",
+     "type": "application/pdf",
+     "url": "https://www.perodua.com.my/files/Traz_Brochure.pdf"
     }
    ]
   }
