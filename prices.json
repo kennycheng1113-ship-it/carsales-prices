@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25e",
+ "version": "2026-12-25f",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -3193,6 +3193,431 @@
     }
    ],
    "notes": "2,999 cc Diesel · Pickup\n\n西马 Individual Private：\nSelling Price RM138,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM1638.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM140,418.40 · 保额 RM138,000\n公司名下注册费 RM500，路税加倍"
+  },
+  {
+   "id": "byd-dolphin-std",
+   "brand": "BYD",
+   "model": "Dolphin",
+   "variant": "Standard",
+   "price": 100740,
+   "insured": 100000,
+   "roadTax": 40,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Dolphin Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_DOLPHIN_Brochure.pdf"
+    },
+    {
+     "name": "BYD Dolphin Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_DOLPHIN_Brochure_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM100,000\n路税 RM40 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM100,740\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-dolphin-ext",
+   "brand": "BYD",
+   "model": "Dolphin",
+   "variant": "Extended",
+   "price": 125760,
+   "insured": 124000,
+   "roadTax": 160,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Dolphin Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_DOLPHIN_Brochure.pdf"
+    },
+    {
+     "name": "BYD Dolphin Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_DOLPHIN_Brochure_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM124,900\n路税 RM160 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM125,760\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-atto2",
+   "brand": "BYD",
+   "model": "Atto 2",
+   "variant": "",
+   "price": 100700,
+   "insured": 100000,
+   "roadTax": 0,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Atto 2 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_ATTO_2_Brochure.pdf"
+    },
+    {
+     "name": "BYD Atto 2 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_25_ATTO-2-Specsheet_Brochure_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM100,000\n路税 豁免 Exempted · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM100,700\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-atto3-ultra",
+   "brand": "BYD",
+   "model": "Atto 3",
+   "variant": "Ultra",
+   "price": 126660,
+   "insured": 125000,
+   "roadTax": 160,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Atto 3 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_6309.pdf"
+    },
+    {
+     "name": "BYD Atto 3 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM125,800\n路税 RM160 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM126,660\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-atto3-pre",
+   "brand": "BYD",
+   "model": "Atto 3",
+   "variant": "Premium",
+   "price": 139835,
+   "insured": 138000,
+   "roadTax": 335,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Atto 3 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_6309.pdf"
+    },
+    {
+     "name": "BYD Atto 3 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM138,800\n路税 RM335 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM139,835\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-atto3-perf",
+   "brand": "BYD",
+   "model": "Atto 3",
+   "variant": "Performance",
+   "price": 151165,
+   "insured": 149000,
+   "roadTax": 665,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Atto 3 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_6309.pdf"
+    },
+    {
+     "name": "BYD Atto 3 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM149,800\n路税 RM665 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM151,165\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-seal6-dyn",
+   "brand": "BYD",
+   "model": "Seal 6",
+   "variant": "Dynamic",
+   "price": 100770,
+   "insured": 100000,
+   "roadTax": 70,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Seal 6 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEAL_6_Brochure.pdf"
+    },
+    {
+     "name": "BYD Seal 6 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure-Seal-6-Update-1_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM100,000\n路税 RM70 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM100,770\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-seal6-pre",
+   "brand": "BYD",
+   "model": "Seal 6",
+   "variant": "Premium",
+   "price": 116680,
+   "insured": 115000,
+   "roadTax": 180,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Seal 6 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEAL_6_Brochure.pdf"
+    },
+    {
+     "name": "BYD Seal 6 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure-Seal-6-Update-1_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM115,800\n路税 RM180 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM116,680\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-m6-std",
+   "brand": "BYD",
+   "model": "M6",
+   "variant": "Standard",
+   "price": 110600,
+   "insured": 109000,
+   "roadTax": 100,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD M6 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_M6_Brochure.pdf"
+    },
+    {
+     "name": "BYD M6 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_M-6-Pricing_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM109,800\n路税 RM100 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM110,600\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-m6-ext",
+   "brand": "BYD",
+   "model": "M6",
+   "variant": "Extended",
+   "price": 124660,
+   "insured": 123000,
+   "roadTax": 160,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD M6 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_M6_Brochure.pdf"
+    },
+    {
+     "name": "BYD M6 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_M-6-Pricing_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM123,800\n路税 RM160 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM124,660\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-seal-pre",
+   "brand": "BYD",
+   "model": "Seal",
+   "variant": "Premium",
+   "price": 172835,
+   "insured": 171000,
+   "roadTax": 335,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Seal Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_NEW_SEAL_Brochure.pdf"
+    },
+    {
+     "name": "BYD Seal Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_NEW_SEAL_Brochure_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM171,800\n路税 RM335 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM172,835\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-seal-perf",
+   "brand": "BYD",
+   "model": "Seal",
+   "variant": "Performance",
+   "price": 193465,
+   "insured": 191000,
+   "roadTax": 965,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Seal Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_NEW_SEAL_Brochure.pdf"
+    },
+    {
+     "name": "BYD Seal Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_NEW_SEAL_Brochure_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM191,800\n路税 RM965 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM193,465\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-sealion7-dyn",
+   "brand": "BYD",
+   "model": "Sealion 7",
+   "variant": "Dynamic",
+   "price": 164700,
+   "insured": 163000,
+   "roadTax": 200,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Sealion 7 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_Digital.pdf"
+    },
+    {
+     "name": "BYD Sealion 7 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM163,800\n路税 RM200 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM164,700\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-sealion7-pre",
+   "brand": "BYD",
+   "model": "Sealion 7",
+   "variant": "Premium",
+   "price": 189835,
+   "insured": 188000,
+   "roadTax": 335,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Sealion 7 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_Digital.pdf"
+    },
+    {
+     "name": "BYD Sealion 7 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM188,800\n路税 RM335 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM189,835\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-sealion7-perf",
+   "brand": "BYD",
+   "model": "Sealion 7",
+   "variant": "Performance",
+   "price": 205465,
+   "insured": 203000,
+   "roadTax": 965,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Sealion 7 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_Digital.pdf"
+    },
+    {
+     "name": "BYD Sealion 7 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM203,800\n路税 RM965 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM205,465\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-sealion8-pre",
+   "brand": "BYD",
+   "model": "Sealion 8",
+   "variant": "Premium",
+   "price": 240215,
+   "insured": 238000,
+   "roadTax": 715,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Sealion 8 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEALION_8_eBrochure.pdf"
+    },
+    {
+     "name": "BYD Sealion 8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEALION_8_Price_List_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM238,800\n路税 RM715 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM240,215\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "byd-sealion8-perf",
+   "brand": "BYD",
+   "model": "Sealion 8",
+   "variant": "Performance",
+   "price": 262415,
+   "insured": 258000,
+   "roadTax": 2915,
+   "reg": 300,
+   "plate": 150,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "BYD Sealion 8 Brochure",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEALION_8_eBrochure.pdf"
+    },
+    {
+     "name": "BYD Sealion 8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEALION_8_Price_List_WM.pdf"
+    }
+   ],
+   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM258,800\n路税 RM2915 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM262,415\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
   }
  ]
 }
