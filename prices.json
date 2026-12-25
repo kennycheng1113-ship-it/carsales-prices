@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25h",
+ "version": "2026-12-25i",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -3868,6 +3868,181 @@
     }
    ],
    "notes": "2.0 TGDi + 7DCT · AWD\n\nPrivate Individual: \nOTR (excl. insurance) RM179,800\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM179,600\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j5",
+   "brand": "Jaecoo",
+   "model": "J5",
+   "variant": "1.5 TCI 2WD",
+   "price": 108000,
+   "insured": 107700,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J5 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/pdf/J5_Brochure.pdf"
+    },
+    {
+     "name": "Jaecoo J5 1.5 TCI 2WD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J5_pricelist_2WD_PM.pdf"
+    }
+   ],
+   "notes": "1.5 TCI Petrol · 108 kW · 210 Nm\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM108,000\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM107,700\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j5ev",
+   "brand": "Jaecoo",
+   "model": "J5 EV",
+   "variant": "FWD",
+   "price": 118800,
+   "insured": 118000,
+   "roadTax": 180,
+   "reg": 300,
+   "plate": 178,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J5 EV Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/pdf/J5EV_Brochure.pdf"
+    },
+    {
+     "name": "Jaecoo J5 EV FWD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J5EV-Pricelist-PM.pdf"
+    }
+   ],
+   "notes": "EV · 155 kW · 288 Nm · 461 km (NEDC)\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM118,800\nRoad tax RM180 · Registration RM300 · Number plate RM178 · Ownership RM50\nSum insured RM118,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j7",
+   "brand": "Jaecoo",
+   "model": "J7",
+   "variant": "1.6 TGDi 2WD",
+   "price": 138800,
+   "insured": 138100,
+   "roadTax": 120,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J7 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/brochure/J7_brochure_website.pdf"
+    },
+    {
+     "name": "Jaecoo J7 1.6 TGDi 2WD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J7_pricelist_2WD_PM.pdf"
+    }
+   ],
+   "notes": "1.6 TGDi · 194 hp · 290 Nm · 7DCT\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM138,800\nRoad tax RM120 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM138,100\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j7awd",
+   "brand": "Jaecoo",
+   "model": "J7",
+   "variant": "1.6 TGDi AWD",
+   "price": 148800,
+   "insured": 148000,
+   "roadTax": 120,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J7 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/brochure/J7_brochure_website.pdf"
+    },
+    {
+     "name": "Jaecoo J7 1.6 TGDi AWD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J7%20pricelist-AWD-PM.pdf"
+    }
+   ],
+   "notes": "1.6 TGDi · 194 hp · 290 Nm · 7DCT · AWD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM148,800\nRoad tax RM120 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM148,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j7phev",
+   "brand": "Jaecoo",
+   "model": "J7 PHEV",
+   "variant": "SHS-P",
+   "price": 158800,
+   "insured": 158000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J7 PHEV Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/pdf/J7_PHEV_Brochure.pdf"
+    },
+    {
+     "name": "Jaecoo J7 PHEV SHS-P Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J7_PHEV_Pricelist_PM_August.pdf"
+    }
+   ],
+   "notes": "PHEV · 1.5 TGDi + electric motor · 255 kW · 525 Nm\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM158,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM158,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j8",
+   "brand": "Jaecoo",
+   "model": "J8",
+   "variant": "2.0 TGDi 2WD",
+   "price": 178800,
+   "insured": 177000,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J8 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/pdf/J8_Brochure.pdf"
+    },
+    {
+     "name": "Jaecoo J8 2.0 TGDi 2WD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J8_2WD_Price_List.pdf"
+    }
+   ],
+   "notes": "2.0 TGDi · 245 hp · 385 Nm\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM178,800\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM177,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jaecoo-j8awd",
+   "brand": "Jaecoo",
+   "model": "J8",
+   "variant": "2.0 TGDi AWD",
+   "price": 198800,
+   "insured": 197000,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jaecoo J8 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/pdf/J8_Brochure.pdf"
+    },
+    {
+     "name": "Jaecoo J8 2.0 TGDi AWD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.omodajaecoo.com.my/themes/demo/assets/price-list/J8_AWD_Price_List.pdf"
+    }
+   ],
+   "notes": "2.0 TGDi · 245 hp · 385 Nm · AWD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM198,800\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM197,000\nCompany registration fee RM500"
   }
  ]
 }
