@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25g",
+ "version": "2026-12-25h",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -14,8 +14,8 @@
    "rebate": 3000,
    "loanRate": 1.93,
    "loanYears": 5,
-   "promo": "Power Pack: 送 7kW 充电器 · 贷款 1.93% (5 年) · Carsome trade-in RM1,000",
-   "notes": "纯电 EV · CATL LFP 电池 30.12 kWh\n续航 WLTP 225 km / NEDC 285 km\n58 kW · 130 Nm · 0-50km/h 4.4 秒\n快充 DC 53 kW (30-80% 约 21 分钟) · AC 6.6 kW\n后驱 RWD · Halogen 头灯\n\n💰 OTR 不含保险: 私人 RM59,800 / 公司 RM60,000\n🔥 Special Launch Price: 私人 RM56,800 / 公司 RM57,000\n🛡 建议保额 (私人): RM56,000\n\ne.MAS 5 Power Pack:\n• 送 7kW 家用充电器 + 3-pin 充电器\n• 5 年无限上网\n• 5 年贷款利率 1.93%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Jade Green、Marble Cream、Quartz Rose、Graphite Silver、Slate Grey\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "promo": "Power Pack: Free 7kW charger · Loan 1.93% (5 years) · Carsome trade-in RM1,000",
+   "notes": "Full EV · CATL LFP battery 30.12 kWh\nrange WLTP 225 km / NEDC 285 km\n58 kW · 130 Nm · 0-50km/h 4.4 s \nFast charge DC 53 kW (30-80% approx. 21 min) · AC 6.6 kW\nRWD · Halogen headlamps \n\n💰 OTR excl. insurance: private RM59,800 / Company RM60,000\n🔥 Special Launch Price: private RM56,800 / Company RM57,000\n🛡 Suggested sum insured (private): RM56,000\n\ne.MAS 5 Power Pack:\n• Free 7kW home charger + 3-pin charger \n• 5 years unlimited data \n• 5 years loan rate 1.93% (selected banks) \n• Carsome trade-in subsidy RM1,000 (until end of 12/2026) \n\nColour: Jade Green, Marble Cream, Quartz Rose, Graphite Silver, Slate Grey\nWarranty: 6 years unlimited-mileage vehicle / 8 years or 160,000km high-voltage battery & components",
    "brochures": [
     {
      "name": "PROTON e.MAS 5 Brochure.pdf",
@@ -41,8 +41,8 @@
    "rebate": 3000,
    "loanRate": 1.93,
    "loanYears": 5,
-   "promo": "Power Pack: 送 7kW 充电器 · 贷款 1.93% (5 年) · Carsome trade-in RM1,000",
-   "notes": "纯电 EV · CATL LFP 电池 40.16 kWh\n续航 WLTP 325 km / NEDC 385 km\n85 kW · 160 Nm · 0-50km/h 3.9 秒\n快充 DC 71 kW (30-80% 约 21 分钟) · AC 6.6 kW\n后驱 RWD · LED 头灯 · ADAS 驾驶辅助 · 360° 摄像头\n\n💰 OTR 不含保险: 私人 RM72,800 / 公司 RM73,000\n🔥 Special Launch Price: 私人 RM69,800 / 公司 RM70,000\n🛡 建议保额 (私人): RM69,000\n\ne.MAS 5 Power Pack:\n• 送 7kW 家用充电器 + 3-pin 充电器\n• 5 年无限上网\n• 5 年贷款利率 1.93%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Jade Green、Marble Cream、Quartz Rose、Graphite Silver、Slate Grey\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "promo": "Power Pack: Free 7kW charger · Loan 1.93% (5 years) · Carsome trade-in RM1,000",
+   "notes": "Full EV · CATL LFP battery 40.16 kWh\nrange WLTP 325 km / NEDC 385 km\n85 kW · 160 Nm · 0-50km/h 3.9 s \nFast charge DC 71 kW (30-80% approx. 21 min) · AC 6.6 kW\nRWD · LED headlamps · ADAS driver assist · 360° camera \n\n💰 OTR excl. insurance: private RM72,800 / Company RM73,000\n🔥 Special Launch Price: private RM69,800 / Company RM70,000\n🛡 Suggested sum insured (private): RM69,000\n\ne.MAS 5 Power Pack:\n• Free 7kW home charger + 3-pin charger \n• 5 years unlimited data \n• 5 years loan rate 1.93% (selected banks) \n• Carsome trade-in subsidy RM1,000 (until end of 12/2026) \n\nColour: Jade Green, Marble Cream, Quartz Rose, Graphite Silver, Slate Grey\nWarranty: 6 years unlimited-mileage vehicle / 8 years or 160,000km high-voltage battery & components",
    "brochures": [
     {
      "name": "PROTON e.MAS 5 Brochure.pdf",
@@ -66,8 +66,8 @@
    "insured": 96000,
    "roadTax": 180,
    "rebate": 7000,
-   "promo": "Launch Rebate RM7,000 · Power Pack+ 送充电器、V2L、Trade-in RM5,000",
-   "notes": "纯电 SUV · AEGIS 刀片电池 49.52 kWh\n续航 WLTP 345 km / NEDC 410 km\n160 kW · 320 Nm · 0-100km/h 6.9 秒 · 极速 175 km/h\n快充 DC 80 kW (30-80% 约 20 分钟) · AC 11 kW (10-100% 4.9 小时)\n18 寸 225/55 R18 · 车重 1,662 kg · 15.4\" 2.5K 屏幕\n\n💰 OTR 不含保险: 私人 RM103,800 / 公司 RM104,000\n🔥 Launch Rebate RM7,000: 私人 RM96,800 / 公司 RM97,000\n🛡 建议保额 (私人): RM96,000\n\ne.MAS 7 Power Pack+:\n• 送 7kW 家用充电器 (RM1,500)\n• 送 V2L 转接头 (RM500)\n• 5 年无限上网 (RM1,800)\n• Trade-in 回扣 RM5,000\n• 送 Tonneau cover\n\n颜色: Platinum Silver、Turquoise Green、Slate Grey、Quartz Rose、Lithium White、Obsidian Black\n内装: Indigo Blue / Alabaster White（白内装只限 Turquoise Green & Quartz Rose 的 Premium / Premium Plus）\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "promo": "Launch Rebate RM7,000 · Power Pack+ free charger, V2L, Trade-in RM5,000",
+   "notes": "Full EV SUV · AEGIS Blade battery 49.52 kWh\nrange WLTP 345 km / NEDC 410 km\n160 kW · 320 Nm · 0-100km/h 6.9 s · Top speed 175 km/h\nFast charge DC 80 kW (30-80% approx. 20 min) · AC 11 kW (10-100% 4.9 hours)\n18-inch 225/55 R18 · Weight 1,662 kg · 15.4\"2.5K screen \n\n💰 OTR excl. insurance: private RM103,800 / Company RM104,000\n🔥 Launch Rebate RM7,000: private RM96,800 / Company RM97,000\n🛡 Suggested sum insured (private): RM96,000\n\ne.MAS 7 Power Pack+:\n• Free 7kW home charger (RM1,500)\n• Free V2L adapter (RM500)\n• 5 years unlimited data (RM1,800)\n• Trade-in Rebate RM5,000\n• Tonneau cover\n\nColour: Platinum Silver, Turquoise Green, Slate Grey, Quartz Rose, Lithium White, Obsidian Black\nInterior: Indigo Blue / Alabaster White (white interior only for Turquoise Green & Quartz Rose Premium / Premium Plus)\nWarranty: 6 years unlimited-mileage vehicle / 8 years or 160,000km high-voltage battery & components",
    "brochures": [
     {
      "name": "PROTON e.MAS 7 Brochure 2026.pdf",
@@ -91,8 +91,8 @@
    "insured": 112000,
    "roadTax": 180,
    "rebate": 7000,
-   "promo": "Launch Rebate RM7,000 · Power Pack+ 送充电器、V2L、Trade-in RM5,000",
-   "notes": "纯电 SUV · AEGIS 刀片电池 60.22 kWh\n续航 WLTP 410 km / NEDC 470 km\n160 kW · 320 Nm · 0-100km/h 7.1 秒 · 极速 175 km/h\n快充 DC 100 kW (30-80% 约 20 分钟) · AC 11 kW (10-100% 6.1 小时)\n19 寸 235/50 R19 · 车重 1,765 kg\n全景天窗 · 电动尾门 · HUD 抬头显示 · 前座通风 · 16 喇叭 Flyme 音响 · 256 色氛围灯\n\n💰 OTR 不含保险: 私人 RM119,800 / 公司 RM120,000\n🔥 Launch Rebate RM7,000: 私人 RM112,800 / 公司 RM113,000\n🛡 建议保额 (私人): RM112,000\n\ne.MAS 7 Power Pack+:\n• 送 7kW 家用充电器 (RM1,500)\n• 送 V2L 转接头 (RM500)\n• 5 年无限上网 (RM1,800)\n• Trade-in 回扣 RM5,000\n• 送 Tonneau cover\n\n颜色: Platinum Silver、Turquoise Green、Slate Grey、Quartz Rose、Lithium White、Obsidian Black\n内装: Indigo Blue / Alabaster White（白内装只限 Turquoise Green & Quartz Rose 的 Premium / Premium Plus）\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "promo": "Launch Rebate RM7,000 · Power Pack+ free charger, V2L, Trade-in RM5,000",
+   "notes": "Full EV SUV · AEGIS Blade battery 60.22 kWh\nrange WLTP 410 km / NEDC 470 km\n160 kW · 320 Nm · 0-100km/h 7.1 s · Top speed 175 km/h\nFast charge DC 100 kW (30-80% approx. 20 min) · AC 11 kW (10-100% 6.1 hours)\n19-inch 235/50 R19 · Weight 1,765 kg\npanoramic roof · power tailgate · HUD · ventilated front seats · 16 speakers Flyme audio · 256-colour ambient light \n\n💰 OTR excl. insurance: private RM119,800 / Company RM120,000\n🔥 Launch Rebate RM7,000: private RM112,800 / Company RM113,000\n🛡 Suggested sum insured (private): RM112,000\n\ne.MAS 7 Power Pack+:\n• Free 7kW home charger (RM1,500)\n• Free V2L adapter (RM500)\n• 5 years unlimited data (RM1,800)\n• Trade-in Rebate RM5,000\n• Tonneau cover\n\nColour: Platinum Silver, Turquoise Green, Slate Grey, Quartz Rose, Lithium White, Obsidian Black\nInterior: Indigo Blue / Alabaster White (white interior only for Turquoise Green & Quartz Rose Premium / Premium Plus)\nWarranty: 6 years unlimited-mileage vehicle / 8 years or 160,000km high-voltage battery & components",
    "brochures": [
     {
      "name": "PROTON e.MAS 7 Brochure 2026.pdf",
@@ -116,8 +116,8 @@
    "insured": 118000,
    "roadTax": 180,
    "rebate": 7000,
-   "promo": "Launch Rebate RM7,000 · Power Pack+ 送充电器、V2L、Trade-in RM5,000",
-   "notes": "纯电 SUV · 最高配 · AEGIS 刀片电池 68.39 kWh\n续航 WLTP 450 km / NEDC 525 km\n160 kW · 320 Nm · 0-100km/h 7.6 秒 · 极速 175 km/h\n快充 DC 115 kW (30-80% 约 20 分钟) · AC 11 kW (10-100% 6.7 小时)\n19 寸 235/50 R19 · 车重 1,815 kg\n\n比 Premium 多:\n• 前座通风 + 按摩座椅\n• 副驾 4 向电动座椅 + 记忆功能 · 副驾腿托\n• 新 ADAS: Evasive Manoeuvre Assist、Front Cross-Traffic Alert、Active Lane Change Assist\n\n💰 OTR 不含保险: 私人 RM125,800 / 公司 RM126,000\n🔥 Launch Rebate RM7,000: 私人 RM118,800 / 公司 RM119,000\n🛡 建议保额 (私人): RM118,000\n\ne.MAS 7 Power Pack+:\n• 送 7kW 家用充电器 (RM1,500)\n• 送 V2L 转接头 (RM500)\n• 5 年无限上网 (RM1,800)\n• Trade-in 回扣 RM5,000\n• 送 Tonneau cover\n\n颜色: Platinum Silver、Turquoise Green、Slate Grey、Quartz Rose、Lithium White、Obsidian Black\n内装: Indigo Blue / Alabaster White（白内装只限 Turquoise Green & Quartz Rose 的 Premium / Premium Plus）\n保修: 6 年无限里程整车 / 8 年或 160,000km 高压电池和组件",
+   "promo": "Launch Rebate RM7,000 · Power Pack+ free charger, V2L, Trade-in RM5,000",
+   "notes": "Full EV SUV · Top spec · AEGIS Blade battery 68.39 kWh\nrange WLTP 450 km / NEDC 525 km\n160 kW · 320 Nm · 0-100km/h 7.6 s · Top speed 175 km/h\nFast charge DC 115 kW (30-80% approx. 20 min) · AC 11 kW (10-100% 6.7 hours)\n19-inch 235/50 R19 · Weight 1,815 kg\n\nPremium adds:\n• ventilated front seats + massage seats \n• passenger 4-way power seat + memory · passenger leg rest \n• New ADAS: Evasive Manoeuvre Assist, Front Cross-Traffic Alert, Active Lane Change Assist\n\n💰 OTR excl. insurance: private RM125,800 / Company RM126,000\n🔥 Launch Rebate RM7,000: private RM118,800 / Company RM119,000\n🛡 Suggested sum insured (private): RM118,000\n\ne.MAS 7 Power Pack+:\n• Free 7kW home charger (RM1,500)\n• Free V2L adapter (RM500)\n• 5 years unlimited data (RM1,800)\n• Trade-in Rebate RM5,000\n• Tonneau cover\n\nColour: Platinum Silver, Turquoise Green, Slate Grey, Quartz Rose, Lithium White, Obsidian Black\nInterior: Indigo Blue / Alabaster White (white interior only for Turquoise Green & Quartz Rose Premium / Premium Plus)\nWarranty: 6 years unlimited-mileage vehicle / 8 years or 160,000km high-voltage battery & components",
    "brochures": [
     {
      "name": "PROTON e.MAS 7 Brochure 2026.pdf",
@@ -143,8 +143,8 @@
    "rebate": 4000,
    "loanRate": 1.68,
    "loanYears": 5,
-   "promo": "Launch Power Pack: 送 7kW 充电器 · 贷款低至 1.68% (5 年) · Carsome trade-in RM1,000",
-   "notes": "PHEV 插电混动 · 1.5L 引擎 + 电动马达 (前驱 FWD)\n电池 18.4 kWh LFP · 纯电续航 105 km (NEDC)\n总续航 1,000 km · 油耗 4.3 L/100km (NEDC)\n综合 193 kW · 262 Nm · 0-100km/h 8.0 秒\n快充 DC 30 kW · AC 6.6 kW · 18 寸轮胎 · 油箱 51 L\n\n💰 OTR 不含保险: 私人 RM109,800 / 公司 RM110,150\n🔥 Special Launch Price: 私人 RM105,800 / 公司 RM106,150\n🛡 建议保额 (私人): RM105,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• 送 7kW 家用充电器\n• 5 年每月 2GB 上网\n• 5 年贷款利率低至 1.68%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Aquamarine Blue、Obsidian Black、Galena Grey、Lithium White、Mercury Silver、Emerald Green\n内装: Alabaster White / Onyx Black",
+   "promo": "Launch Power Pack: Free 7kW charger · loan from 1.68% (5 years) · Carsome trade-in RM1,000",
+   "notes": "PHEV Plug-in hybrid · 1.5L engine + electric motor (FWD)\nbattery 18.4 kWh LFP · EV range 105 km (NEDC)\nTotal range 1,000 km · Fuel use 4.3 L/100km (NEDC)\ncombined 193 kW · 262 Nm · 0-100km/h 8.0 s \nFast charge DC 30 kW · AC 6.6 kW · 18-inch tyres · fuel tank 51 L\n\n💰 OTR excl. insurance: private RM109,800 / Company RM110,150\n🔥 Special Launch Price: private RM105,800 / Company RM106,150\n🛡 Suggested sum insured (private): RM105,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• Free 7kW home charger \n• 5 years, monthly 2GB data \n• 5 years loan rate from 1.68% (selected banks) \n• Carsome trade-in subsidy RM1,000 (until end of 12/2026) \n\nColour: Aquamarine Blue, Obsidian Black, Galena Grey, Lithium White, Mercury Silver, Emerald Green\nInterior: Alabaster White / Onyx Black",
    "brochures": [
     {
      "name": "PROTON e.MAS 7 PHEV Brochure.pdf",
@@ -170,8 +170,8 @@
    "rebate": 4000,
    "loanRate": 1.68,
    "loanYears": 5,
-   "promo": "Launch Power Pack: 送 7kW 充电器 · 贷款低至 1.68% (5 年) · Carsome trade-in RM1,000",
-   "notes": "PHEV 插电混动 · 1.5L 引擎 + 电动马达 (前驱 FWD)\n电池 29.8 kWh LFP · 纯电续航 170 km (NEDC)\n总续航 1,065 km · 油耗 4.4 L/100km (NEDC)\n综合 193 kW · 262 Nm · 0-100km/h 8.2 秒\n快充 DC 60 kW · AC 6.6 kW · 19 寸轮胎 · 油箱 51 L\n\n💰 OTR 不含保险: 私人 RM123,800 / 公司 RM124,150\n🔥 Special Launch Price: 私人 RM119,800 / 公司 RM120,150\n🛡 建议保额 (私人): RM119,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• 送 7kW 家用充电器\n• 5 年每月 2GB 上网\n• 5 年贷款利率低至 1.68%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Aquamarine Blue、Obsidian Black、Galena Grey、Lithium White、Mercury Silver、Emerald Green\n内装: Alabaster White / Onyx Black",
+   "promo": "Launch Power Pack: Free 7kW charger · loan from 1.68% (5 years) · Carsome trade-in RM1,000",
+   "notes": "PHEV Plug-in hybrid · 1.5L engine + electric motor (FWD)\nbattery 29.8 kWh LFP · EV range 170 km (NEDC)\nTotal range 1,065 km · Fuel use 4.4 L/100km (NEDC)\ncombined 193 kW · 262 Nm · 0-100km/h 8.2 s \nFast charge DC 60 kW · AC 6.6 kW · 19-inch tyres · fuel tank 51 L\n\n💰 OTR excl. insurance: private RM123,800 / Company RM124,150\n🔥 Special Launch Price: private RM119,800 / Company RM120,150\n🛡 Suggested sum insured (private): RM119,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• Free 7kW home charger \n• 5 years, monthly 2GB data \n• 5 years loan rate from 1.68% (selected banks) \n• Carsome trade-in subsidy RM1,000 (until end of 12/2026) \n\nColour: Aquamarine Blue, Obsidian Black, Galena Grey, Lithium White, Mercury Silver, Emerald Green\nInterior: Alabaster White / Onyx Black",
    "brochures": [
     {
      "name": "PROTON e.MAS 7 PHEV Brochure.pdf",
@@ -197,8 +197,8 @@
    "rebate": 4000,
    "loanRate": 1.68,
    "loanYears": 5,
-   "promo": "Launch Power Pack: 送 7kW 充电器 · 贷款低至 1.68% (5 年) · Carsome trade-in RM1,000",
-   "notes": "PHEV 插电混动 · 最高配\n电池 29.8 kWh LFP · 纯电续航 170 km (NEDC)\n总续航 1,065 km · 油耗 4.4 L/100km (NEDC)\n综合 193 kW · 262 Nm · 0-100km/h 8.2 秒\n快充 DC 60 kW · AC 6.6 kW · 19 寸轮胎 · 油箱 51 L\n（详细配置看 brochure 规格表）\n\n💰 OTR 不含保险: 私人 RM129,800 / 公司 RM130,150\n🔥 Special Launch Price: 私人 RM125,800 / 公司 RM126,150\n🛡 建议保额 (私人): RM125,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• 送 7kW 家用充电器\n• 5 年每月 2GB 上网\n• 5 年贷款利率低至 1.68%（指定银行）\n• Carsome trade-in 补贴 RM1,000（到 2026 年 12 月底）\n\n颜色: Aquamarine Blue、Obsidian Black、Galena Grey、Lithium White、Mercury Silver、Emerald Green\n内装: Alabaster White / Onyx Black",
+   "promo": "Launch Power Pack: Free 7kW charger · loan from 1.68% (5 years) · Carsome trade-in RM1,000",
+   "notes": "PHEV Plug-in hybrid · Top spec \nbattery 29.8 kWh LFP · EV range 170 km (NEDC)\nTotal range 1,065 km · Fuel use 4.4 L/100km (NEDC)\ncombined 193 kW · 262 Nm · 0-100km/h 8.2 s \nFast charge DC 60 kW · AC 6.6 kW · 19-inch tyres · fuel tank 51 L\n(Full specs in brochure spec sheet) \n\n💰 OTR excl. insurance: private RM129,800 / Company RM130,150\n🔥 Special Launch Price: private RM125,800 / Company RM126,150\n🛡 Suggested sum insured (private): RM125,000\n\ne.MAS 7 PHEV Launch Power Pack:\n• Free 7kW home charger \n• 5 years, monthly 2GB data \n• 5 years loan rate from 1.68% (selected banks) \n• Carsome trade-in subsidy RM1,000 (until end of 12/2026) \n\nColour: Aquamarine Blue, Obsidian Black, Galena Grey, Lithium White, Mercury Silver, Emerald Green\nInterior: Alabaster White / Onyx Black",
    "brochures": [
     {
      "name": "PROTON e.MAS 7 PHEV Brochure.pdf",
@@ -224,7 +224,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM90,310.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM90,600 · 保额 RM90,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Petrol \n\nIndividual Private: \nSelling Price RM90,310.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM90,600 · Sum insured RM90,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Vios Brochure",
@@ -250,7 +250,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM96,310.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM96,600 · 保额 RM96,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Petrol \n\nIndividual Private: \nSelling Price RM96,310.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM96,600 · Sum insured RM96,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Vios Brochure",
@@ -276,7 +276,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM103,610.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM103,900 · 保额 RM103,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Hybrid\n\nIndividual Private: \nSelling Price RM103,610.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM103,900 · Sum insured RM103,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Vios Brochure",
@@ -302,7 +302,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM109,610.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM109,900 · 保额 RM109,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Hybrid\n\nIndividual Private: \nSelling Price RM109,610.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM109,900 · Sum insured RM109,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Vios Brochure",
@@ -328,7 +328,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM90,110.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM90,400 · 保额 RM90,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Petrol \n\nIndividual Private: \nSelling Price RM90,110.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM90,400 · Sum insured RM90,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Yaris Brochure",
@@ -354,7 +354,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM96,110.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM96,400 · 保额 RM96,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Petrol \n\nIndividual Private: \nSelling Price RM96,110.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM96,400 · Sum insured RM96,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Yaris Brochure",
@@ -380,7 +380,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc 汽油\n\n西马 Individual Private：\nSelling Price RM99,580.00\n路税 RM120.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM99,900 · 保额 RM99,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Petrol \n\nIndividual Private: \nSelling Price RM99,580.00\nRoad tax RM120.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM99,900 · Sum insured RM99,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Yaris Cross Brochure",
@@ -406,7 +406,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM109,580.00\n路税 RM120.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM109,900 · 保额 RM109,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Hybrid\n\nIndividual Private: \nSelling Price RM109,580.00\nRoad tax RM120.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM109,900 · Sum insured RM109,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Yaris Cross Brochure",
@@ -432,7 +432,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1,496 cc 汽油 · 7 座\n\n西马 Individual Private：\nSelling Price RM94,710.00\n路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM95,000 · 保额 RM94,000\n公司名下注册费 RM500",
+   "notes": "1,496 cc Petrol · 7-seater \n\nIndividual Private: \nSelling Price RM94,710.00\nRoad tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM95,000 · Sum insured RM94,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Veloz Brochure",
@@ -458,7 +458,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,798 cc 汽油\n\n西马 Individual Private：\nSelling Price RM144,120.80\nPuspakom RM50\n路税 RM279.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM144,800 · 保额 RM144,000\n公司名下注册费 RM500",
+   "notes": "1,798 cc Petrol \n\nIndividual Private: \nSelling Price RM144,120.80\nPuspakom RM50\nRoad tax RM279.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM144,800 · Sum insured RM144,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Corolla Brochure",
@@ -484,7 +484,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,798 cc 汽油\n\n西马 Individual Private：\nSelling Price RM149,120.80\nPuspakom RM50\n路税 RM279.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM149,800 · 保额 RM149,000\n公司名下注册费 RM500",
+   "notes": "1,798 cc Petrol \n\nIndividual Private: \nSelling Price RM149,120.80\nPuspakom RM50\nRoad tax RM279.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM149,800 · Sum insured RM149,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Corolla Brochure",
@@ -510,7 +510,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "1,798 cc 汽油\n\n西马 Individual Private：\nSelling Price RM133,090.60\n路税 RM359.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM133,800 · 保额 RM133,000\n公司名下注册费 RM500",
+   "notes": "1,798 cc Petrol \n\nIndividual Private: \nSelling Price RM133,090.60\nRoad tax RM359.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM133,800 · Sum insured RM133,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Corolla Cross Brochure",
@@ -536,7 +536,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "1,798 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM140,090.60\n路税 RM359.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM140,800 · 保额 RM140,000\n公司名下注册费 RM500",
+   "notes": "1,798 cc Hybrid\n\nIndividual Private: \nSelling Price RM140,090.60\nRoad tax RM359.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM140,800 · Sum insured RM140,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Corolla Cross Brochure",
@@ -562,7 +562,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "1,798 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM148,090.60\n路税 RM359.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM148,800 · 保额 RM148,000\n公司名下注册费 RM500",
+   "notes": "1,798 cc Hybrid\n\nIndividual Private: \nSelling Price RM148,090.60\nRoad tax RM359.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM148,800 · Sum insured RM148,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Corolla Cross Brochure",
@@ -588,7 +588,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,487 cc 汽油\n\n西马 Individual Private：\nSelling Price RM220,533.00\nPuspakom RM50\n路税 RM867.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM221,800 · 保额 RM220,000\n公司名下注册费 RM500",
+   "notes": "2,487 cc Petrol \n\nIndividual Private: \nSelling Price RM220,533.00\nPuspakom RM50\nRoad tax RM867.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM221,800 · Sum insured RM220,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Camry Price List (Semenanjung)",
@@ -609,7 +609,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,487 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM247,533.00\nPuspakom RM50\n路税 RM867.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM248,800 · 保额 RM247,000\n公司名下注册费 RM500",
+   "notes": "2,487 cc Hybrid\n\nIndividual Private: \nSelling Price RM247,533.00\nPuspakom RM50\nRoad tax RM867.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM248,800 · Sum insured RM247,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Camry Price List (Semenanjung)",
@@ -630,7 +630,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,987 cc 汽油 · 7 座\n\n西马 Individual Private：\nSelling Price RM164,226.50\nPuspakom RM50\n路税 RM373.50 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM165,000 · 保额 RM164,000\n公司名下注册费 RM500",
+   "notes": "1,987 cc Petrol · 7-seater \n\nIndividual Private: \nSelling Price RM164,226.50\nPuspakom RM50\nRoad tax RM373.50 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM165,000 · Sum insured RM164,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Innova Zenix Brochure",
@@ -656,7 +656,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,987 cc Hybrid · 7 座\n\n西马 Individual Private：\nSelling Price RM201,226.50\nPuspakom RM50\n路税 RM373.50 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM202,000 · 保额 RM201,000\n公司名下注册费 RM500",
+   "notes": "1,987 cc Hybrid · 7-seater \n\nIndividual Private: \nSelling Price RM201,226.50\nPuspakom RM50\nRoad tax RM373.50 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM202,000 · Sum insured RM201,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Innova Zenix Brochure",
@@ -682,7 +682,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,487 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM287,770.40\nPuspakom RM50\n路税 RM829.60 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM289,000 · 保额 RM287,000\n公司名下注册费 RM500",
+   "notes": "2,487 cc Hybrid\n\nIndividual Private: \nSelling Price RM287,770.40\nPuspakom RM50\nRoad tax RM829.60 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM289,000 · Sum insured RM287,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Harrier Brochure",
@@ -708,7 +708,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM194,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM195,880 · 保额 RM194,000\n公司名下注册费 RM500",
+   "notes": "2,393 cc Diesel\n\nIndividual Private: \nSelling Price RM194,775.60\nRoad tax RM754.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM195,880 · Sum insured RM194,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Fortuner Brochure",
@@ -734,7 +734,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,694 cc 汽油\n\n西马 Individual Private：\nSelling Price RM201,379.60\n路税 RM1150.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM202,880 · 保额 RM201,000\n公司名下注册费 RM500",
+   "notes": "2,694 cc Petrol \n\nIndividual Private: \nSelling Price RM201,379.60\nRoad tax RM1150.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM202,880 · Sum insured RM201,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Fortuner Brochure",
@@ -760,7 +760,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM240,282.00\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM241,880 · 保额 RM240,000\n公司名下注册费 RM500",
+   "notes": "2,755 cc Diesel\n\nIndividual Private: \nSelling Price RM240,282.00\nRoad tax RM1248.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM241,880 · Sum insured RM240,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Fortuner Brochure",
@@ -786,7 +786,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM103,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM104,880 · 保额 RM103,000\n公司名下注册费 RM500",
+   "notes": "2,393 cc Diesel\n\nIndividual Private: \nSelling Price RM103,775.60\nRoad tax RM754.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM104,880 · Sum insured RM103,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -812,7 +812,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM116,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM117,880 · 保额 RM116,000\n公司名下注册费 RM500",
+   "notes": "2,393 cc Diesel\n\nIndividual Private: \nSelling Price RM116,775.60\nRoad tax RM754.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM117,880 · Sum insured RM116,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -838,7 +838,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM118,775.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM119,880 · 保额 RM118,000\n公司名下注册费 RM500",
+   "notes": "2,393 cc Diesel\n\nIndividual Private: \nSelling Price RM118,775.60\nRoad tax RM754.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM119,880 · Sum insured RM118,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -864,7 +864,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,393 cc Diesel\n\n西马 Individual Private：\nSelling Price RM148,475.60\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM149,580 · 保额 RM148,000\n公司名下注册费 RM500",
+   "notes": "2,393 cc Diesel\n\nIndividual Private: \nSelling Price RM148,475.60\nRoad tax RM754.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM149,580 · Sum insured RM148,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -890,7 +890,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM161,482.00\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM163,080 · 保额 RM161,000\n公司名下注册费 RM500",
+   "notes": "2,755 cc Diesel\n\nIndividual Private: \nSelling Price RM161,482.00\nRoad tax RM1248.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM163,080 · Sum insured RM161,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -916,7 +916,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM171,682.00\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM173,280 · 保额 RM171,000\n公司名下注册费 RM500",
+   "notes": "2,755 cc Diesel\n\nIndividual Private: \nSelling Price RM171,682.00\nRoad tax RM1248.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM173,280 · Sum insured RM171,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -942,7 +942,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "电动 EV · 144 kW\n\n西马 Individual Private：\nSelling Price RM225,740.00\nPuspakom RM50\n路税 RM160.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM226,300 · 保额 RM225,000\n公司名下注册费 RM500",
+   "notes": "Electric EV · 144 kW\n\nIndividual Private: \nSelling Price RM225,740.00\nPuspakom RM50\nRoad tax RM160.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM226,300 · Sum insured RM225,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hilux Brochure",
@@ -968,7 +968,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "电动 EV · 167 kW\n\n西马 Individual Private：\nSelling Price RM219,400.00\nPuspakom RM50\n路税 RM200.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM220,000 · 保额 RM219,000\n公司名下注册费 RM500",
+   "notes": "Electric EV · 167 kW\n\nIndividual Private: \nSelling Price RM219,400.00\nPuspakom RM50\nRoad tax RM200.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM220,000 · Sum insured RM219,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota bZ4X Brochure",
@@ -994,7 +994,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "电动 EV · 128 kW\n\n西马 Individual Private：\nSelling Price RM197,480.00\nPuspakom RM50\n路税 RM120.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM198,000 · 保额 RM197,000\n公司名下注册费 RM500",
+   "notes": "Electric EV · 128 kW\n\nIndividual Private: \nSelling Price RM197,480.00\nPuspakom RM50\nRoad tax RM120.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM198,000 · Sum insured RM197,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Urban Cruiser Brochure",
@@ -1020,7 +1020,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,494 cc 汽油\n\n西马 Individual Private：\nSelling Price RM446,764.80\nPuspakom RM50\n路税 RM835.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM448,000 · 保额 RM446,000\n公司名下注册费 RM500",
+   "notes": "2,494 cc Petrol \n\nIndividual Private: \nSelling Price RM446,764.80\nPuspakom RM50\nRoad tax RM835.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM448,000 · Sum insured RM446,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Vellfire Brochure",
@@ -1046,7 +1046,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,487 cc Hybrid\n\n西马 Individual Private：\nSelling Price RM548,670.40\nPuspakom RM50\n路税 RM829.60 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM549,900 · 保额 RM548,000\n公司名下注册费 RM500",
+   "notes": "2,487 cc Hybrid\n\nIndividual Private: \nSelling Price RM548,670.40\nPuspakom RM50\nRoad tax RM829.60 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM549,900 · Sum insured RM548,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Vellfire Brochure",
@@ -1072,7 +1072,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,393 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM546,845.60\nPuspakom RM50\n路税 RM754.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM548,000 · 保额 RM547,000\n公司名下注册费 RM500",
+   "notes": "2,393 cc Turbo Petrol \n\nIndividual Private: \nSelling Price RM546,845.60\nPuspakom RM50\nRoad tax RM754.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM548,000 · Sum insured RM547,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Alphard Brochure",
@@ -1098,7 +1098,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,387 cc 汽油\n\n西马 Individual Private：\nSelling Price RM294,833.00\nPuspakom RM50\n路税 RM767.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM296,000 · 保额 RM295,000\n公司名下注册费 RM500",
+   "notes": "2,387 cc Petrol \n\nIndividual Private: \nSelling Price RM294,833.00\nPuspakom RM50\nRoad tax RM767.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM296,000 · Sum insured RM295,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota GR86 Brochure",
@@ -1124,7 +1124,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,387 cc 汽油\n\n西马 Individual Private：\nSelling Price RM304,833.00\nPuspakom RM50\n路税 RM767.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM306,000 · 保额 RM305,000\n公司名下注册费 RM500",
+   "notes": "2,387 cc Petrol \n\nIndividual Private: \nSelling Price RM304,833.00\nPuspakom RM50\nRoad tax RM767.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM306,000 · Sum insured RM305,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota GR86 Brochure",
@@ -1150,7 +1150,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM368,342.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM368,950 · 保额 RM368,000\n公司名下注册费 RM500",
+   "notes": "1,618 cc Turbo Petrol \n\nIndividual Private: \nSelling Price RM368,342.80\nPuspakom RM50\nRoad tax RM207.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM368,950 · Sum insured RM368,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota GR Corolla Brochure",
@@ -1176,7 +1176,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM378,342.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM378,950 · 保额 RM378,000\n公司名下注册费 RM500",
+   "notes": "1,618 cc Turbo Petrol \n\nIndividual Private: \nSelling Price RM378,342.80\nPuspakom RM50\nRoad tax RM207.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM378,950 · Sum insured RM378,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota GR Corolla Brochure",
@@ -1202,7 +1202,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM314,992.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM315,600 · 保额 RM315,000\n公司名下注册费 RM500",
+   "notes": "1,618 cc Turbo Petrol \n\nIndividual Private: \nSelling Price RM314,992.80\nPuspakom RM50\nRoad tax RM207.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM315,600 · Sum insured RM315,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota GR Yaris Brochure",
@@ -1228,7 +1228,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "1,618 cc Turbo 汽油\n\n西马 Individual Private：\nSelling Price RM324,992.80\nPuspakom RM50\n路税 RM207.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM325,600 · 保额 RM325,000\n公司名下注册费 RM500",
+   "notes": "1,618 cc Turbo Petrol \n\nIndividual Private: \nSelling Price RM324,992.80\nPuspakom RM50\nRoad tax RM207.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM325,600 · Sum insured RM325,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota GR Yaris Brochure",
@@ -1254,7 +1254,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 50,
-   "notes": "2,755 cc Diesel\n\n西马 Individual Private：\nSelling Price RM170,352.00\nPuspakom RM50\n路税 RM1248.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM172,000 · 保额 RM170,000\n公司名下注册费 RM500",
+   "notes": "2,755 cc Diesel\n\nIndividual Private: \nSelling Price RM170,352.00\nPuspakom RM50\nRoad tax RM1248.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM172,000 · Sum insured RM170,000\nCompany registration fee RM500",
    "brochures": [
     {
      "name": "Toyota Hiace Brochure",
@@ -1279,7 +1279,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM89,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM89,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Brochure",
@@ -1299,7 +1299,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM94,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM94,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Brochure",
@@ -1319,7 +1319,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM99,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM99,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Brochure",
@@ -1339,7 +1339,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM111,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM111,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Brochure",
@@ -1359,7 +1359,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM95,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM95,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Hatchback Brochure",
@@ -1379,7 +1379,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM100,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM100,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Hatchback Brochure",
@@ -1399,7 +1399,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM112,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM112,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda City Hatchback Brochure",
@@ -1419,7 +1419,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM149,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L VTEC Turbo\n\nIndividual Private: \nOTR (excl. insurance) RM149,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda Civic Brochure",
@@ -1439,7 +1439,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM167,900（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "2.0L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM167,900 (Honda official website)\nRoad tax approx. RM376.50 · Registration approx. RM300 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda Civic Brochure",
@@ -1459,7 +1459,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM181,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L VTEC Turbo\n\nIndividual Private: \nOTR (excl. insurance) RM181,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda CR-V Brochure",
@@ -1479,7 +1479,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM178,200（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "2.0L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM178,200 (Honda official website)\nRoad tax approx. RM376.50 · Registration approx. RM300 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda CR-V Brochure",
@@ -1499,7 +1499,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM195,900（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "2.0L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM195,900 (Honda official website)\nRoad tax approx. RM376.50 · Registration approx. RM300 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda CR-V Brochure",
@@ -1519,7 +1519,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM115,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM115,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda HR-V Brochure",
@@ -1539,7 +1539,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM130,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L VTEC Turbo\n\nIndividual Private: \nOTR (excl. insurance) RM130,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda HR-V Brochure",
@@ -1559,7 +1559,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L VTEC Turbo\n\n西马 Individual Private：\nOTR (没保险) RM137,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L VTEC Turbo\n\nIndividual Private: \nOTR (excl. insurance) RM137,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda HR-V Brochure",
@@ -1579,7 +1579,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM143,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM143,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda HR-V Brochure",
@@ -1599,7 +1599,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM94,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM94,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda WR-V Brochure",
@@ -1619,7 +1619,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM98,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM98,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda WR-V Brochure",
@@ -1639,7 +1639,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L i-VTEC 汽油\n\n西马 Individual Private：\nOTR (没保险) RM104,900（Honda 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L i-VTEC Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM104,900 (Honda official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda WR-V Brochure",
@@ -1659,7 +1659,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2.0L VTEC Turbo · 6MT\n\n西马 Individual Private：\nOTR (没保险) RM399,900（Honda 官网）\n路税约 RM378.00 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "2.0L VTEC Turbo · 6MT\n\nIndividual Private: \nOTR (excl. insurance) RM399,900 (Honda official website)\nRoad tax approx. RM378.00 · Registration approx. RM300 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda Civic Type R Brochure",
@@ -1679,7 +1679,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "纯电 EV · 150 kW\n\n西马 Individual Private：\nOTR (没保险) RM150,060（Honda 官网）\n路税约 RM160.00 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "Full EV · 150 kW\n\nIndividual Private: \nOTR (excl. insurance) RM150,060 (Honda official website)\nRoad tax approx. RM160.00 · Registration approx. RM300 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda e:N1 Brochure",
@@ -1699,7 +1699,7 @@
    "reg": 300,
    "plate": 0,
    "insp": 0,
-   "notes": "2.0L e:HEV Hybrid\n\n西马 Individual Private：\nOTR (没保险) RM278,000（Honda 官网）\n路税约 RM376.50 · 注册约 RM300 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "2.0L e:HEV Hybrid\n\nIndividual Private: \nOTR (excl. insurance) RM278,000 (Honda official website)\nRoad tax approx. RM376.50 · Registration approx. RM300 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Honda Prelude Brochure",
@@ -1719,7 +1719,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM22,000（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM22,000 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Axia Brochure",
@@ -1739,7 +1739,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM33,900（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM33,900 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Axia Brochure",
@@ -1759,7 +1759,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM38,500（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM38,500 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Axia Brochure",
@@ -1779,7 +1779,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM43,000（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM43,000 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Axia Brochure",
@@ -1799,7 +1799,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM49,000（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM49,000 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Axia Brochure",
@@ -1819,7 +1819,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油 · 手排\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM34,580（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol · Manual \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM34,580 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Bezza Brochure",
@@ -1839,7 +1839,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM36,580（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM36,580 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Bezza Brochure",
@@ -1859,7 +1859,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.3L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM43,980（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.3L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM43,980 (Perodua official website)\nRoad tax approx. RM70.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Bezza Brochure",
@@ -1879,7 +1879,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.3L 汽油\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM49,980（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.3L Petrol \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM49,980 (Perodua official website)\nRoad tax approx. RM70.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Bezza Brochure",
@@ -1899,7 +1899,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.3L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM46,500（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.3L Petrol · D-CVT\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM46,500 (Perodua official website)\nRoad tax approx. RM70.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Myvi Brochure",
@@ -1919,7 +1919,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.3L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM48,500（Perodua 官网）\n路税约 RM70.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.3L Petrol · D-CVT\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM48,500 (Perodua official website)\nRoad tax approx. RM70.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Myvi Brochure",
@@ -1939,7 +1939,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM50,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · D-CVT\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM50,900 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Myvi Brochure",
@@ -1959,7 +1959,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM54,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · D-CVT\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM54,900 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Myvi Brochure",
@@ -1979,7 +1979,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · D-CVT\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM59,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · D-CVT\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM59,900 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Myvi Brochure",
@@ -1999,7 +1999,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L Turbo\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM62,500（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Turbo\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM62,500 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Ativa Brochure",
@@ -2019,7 +2019,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L Turbo · Metallic（Special Metallic +RM500）\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM67,300（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Turbo · Metallic (Special Metallic +RM500)\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM67,300 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Ativa Brochure",
@@ -2039,7 +2039,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.0L Turbo · Metallic（Special Metallic +RM500 / 2-Tone +RM800）\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM72,600（Perodua 官网）\n路税约 RM20.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.0L Turbo · Metallic (Special Metallic +RM500 / 2-Tone +RM800)\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM72,600 (Perodua official website)\nRoad tax approx. RM20.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Ativa Brochure",
@@ -2059,7 +2059,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · 7 人座\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM68,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · 7-seater \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM68,900 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Aruz Brochure",
@@ -2079,7 +2079,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · 7 人座\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM73,900（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · 7-seater \n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM73,900 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Aruz Brochure",
@@ -2099,7 +2099,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · 7 人座 MPV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM62,500（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · 7-seater MPV\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM62,500 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Alza Brochure",
@@ -2119,7 +2119,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · 7 人座 MPV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM68,000（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · 7-seater MPV\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM68,000 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Alza Brochure",
@@ -2139,7 +2139,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 · 7 人座 MPV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM75,500（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol · 7-seater MPV\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM75,500 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Alza Brochure",
@@ -2159,7 +2159,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 SUV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM76,100（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol SUV\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM76,100 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Traz Brochure",
@@ -2179,7 +2179,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 SUV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM81,100（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol SUV\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM81,100 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Traz Brochure",
@@ -2199,7 +2199,7 @@
    "reg": 150,
    "plate": 0,
    "insp": 0,
-   "notes": "1.5L 汽油 SUV\n\n西马 Individual Private：\nOTR (含 Sales Tax，没保险) RM82,000（Perodua 官网）\n路税约 RM90.00 · 注册约 RM150 · Ownership RM50（估计）\n保额按车价估计，请以保险公司为准",
+   "notes": "1.5L Petrol SUV\n\nIndividual Private: \nOTR (incl. Sales Tax, excl. insurance) RM82,000 (Perodua official website)\nRoad tax approx. RM90.00 · Registration approx. RM150 · Ownership RM50 (estimated)\nSum insured estimated from car price, please confirm with the insurer",
    "brochures": [
     {
      "name": "Perodua Traz Brochure",
@@ -2232,7 +2232,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/ip4lyxes/all-new-proton-saga-pricelist_pm.pdf"
     }
    ],
-   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM38,990\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM39,000\n公司名下注册费 RM500"
+   "notes": "1.5L Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM38,990\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM39,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-saga-exe",
@@ -2258,7 +2258,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/ip4lyxes/all-new-proton-saga-pricelist_pm.pdf"
     }
    ],
-   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM44,990\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM45,000\n公司名下注册费 RM500"
+   "notes": "1.5L Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM44,990\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM45,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-saga-pre",
@@ -2284,7 +2284,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/ip4lyxes/all-new-proton-saga-pricelist_pm.pdf"
     }
    ],
-   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM49,990\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM50,000\n公司名下注册费 RM500"
+   "notes": "1.5L Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM49,990\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM50,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-s70-lite",
@@ -2310,7 +2310,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/wzjbgkbt/proton-s70mc2_pm_22092026.pdf"
     }
    ],
-   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM59,800\n介绍价优惠 RM3,000 → RM56,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM60,000\n公司名下注册费 RM500"
+   "notes": "1.5L Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM59,800\nIntroductory discount RM3,000 → RM56,800\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM60,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-s70-prime",
@@ -2336,7 +2336,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/wzjbgkbt/proton-s70mc2_pm_22092026.pdf"
     }
    ],
-   "notes": "1.5L 汽油\n\n西马 Individual Private：\nOTR (没保险) RM62,800\n介绍价优惠 RM3,000 → RM59,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM63,000\n公司名下注册费 RM500"
+   "notes": "1.5L Petrol \n\nIndividual Private: \nOTR (excl. insurance) RM62,800\nIntroductory discount RM3,000 → RM59,800\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM63,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-s70rs-pre",
@@ -2362,7 +2362,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/3lxaxh4u/pm-2027-proton-s70-rs-pricelist-01122026.pdf"
     }
    ],
-   "notes": "1.5L Turbo\n\n西马 Individual Private：\nOTR (没保险) RM80,800\n介绍价优惠 RM5,000 → RM75,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM81,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo\n\nIndividual Private: \nOTR (excl. insurance) RM80,800\nIntroductory discount RM5,000 → RM75,800\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM81,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-s70rs-sl",
@@ -2388,7 +2388,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/3lxaxh4u/pm-2027-proton-s70-rs-pricelist-01122026.pdf"
     }
    ],
-   "notes": "1.5L Turbo\n\n西马 Individual Private：\nOTR (没保险) RM84,800\n介绍价优惠 RM5,000 → RM79,800\n路税 RM90 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM85,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo\n\nIndividual Private: \nOTR (excl. insurance) RM84,800\nIntroductory discount RM5,000 → RM79,800\nRoad tax RM90 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM85,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x50-exe",
@@ -2414,7 +2414,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/mi4dqgcv/all-new-proton-x50-pricelist_pm.pdf"
     }
    ],
-   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM89,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM90,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo SUV\n\nIndividual Private: \nOTR (excl. insurance) RM89,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM90,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x50-pre",
@@ -2440,7 +2440,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/mi4dqgcv/all-new-proton-x50-pricelist_pm.pdf"
     }
    ],
-   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM101,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM102,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo SUV\n\nIndividual Private: \nOTR (excl. insurance) RM101,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM102,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x50-flag",
@@ -2466,7 +2466,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/mi4dqgcv/all-new-proton-x50-pricelist_pm.pdf"
     }
    ],
-   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM113,300\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM113,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo SUV\n\nIndividual Private: \nOTR (excl. insurance) RM113,300\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM113,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x50se",
@@ -2487,7 +2487,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/cqklceii/x50-se_leaflet_hd.pdf"
     }
    ],
-   "notes": "1.5L Turbo SUV · 介绍价（Sport Edition Exclusive Package 另加 RM1,999）\n\n西马 Individual Private：\nOTR (没保险) RM100,300\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM101,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo SUV · Introductory price (Sport Edition Exclusive Package plus RM1,999)\n\nIndividual Private: \nOTR (excl. insurance) RM100,300\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM101,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x70-exe",
@@ -2513,7 +2513,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/y52ki4nr/pm_pricelist-2026-proton-x70-28-jan.pdf"
     }
    ],
-   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM106,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM107,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo SUV\n\nIndividual Private: \nOTR (excl. insurance) RM106,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM107,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x70-pre",
@@ -2539,7 +2539,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/y52ki4nr/pm_pricelist-2026-proton-x70-28-jan.pdf"
     }
    ],
-   "notes": "1.5L Turbo SUV\n\n西马 Individual Private：\nOTR (没保险) RM119,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM120,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo SUV\n\nIndividual Private: \nOTR (excl. insurance) RM119,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM120,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x90-lite",
@@ -2565,7 +2565,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzlh4qil/pm_pricelist-2026-proton-x90-11-mar.pdf"
     }
    ],
-   "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM106,800\n介绍价优惠 RM7,000 → RM99,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM107,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo 48V · 7-seater \n\nIndividual Private: \nOTR (excl. insurance) RM106,800\nIntroductory discount RM7,000 → RM99,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM107,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x90-prime",
@@ -2591,7 +2591,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzlh4qil/pm_pricelist-2026-proton-x90-11-mar.pdf"
     }
    ],
-   "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM116,800\n介绍价优惠 RM7,000 → RM109,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM117,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo 48V · 7-seater \n\nIndividual Private: \nOTR (excl. insurance) RM116,800\nIntroductory discount RM7,000 → RM109,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM117,000\nCompany registration fee RM500"
   },
   {
    "id": "proton-x90-primex",
@@ -2617,7 +2617,7 @@
      "url": "https://cms-assets.proton.com/proton-cms-blob/media/lzlh4qil/pm_pricelist-2026-proton-x90-11-mar.pdf"
     }
    ],
-   "notes": "1.5L Turbo 48V · 7 人座\n\n西马 Individual Private：\nOTR (没保险) RM122,800\n介绍价优惠 RM7,000 → RM115,800\n路税 RM120 · 注册 RM150 · 车牌 RM50 · Ownership RM50\n保额 RM123,000\n公司名下注册费 RM500"
+   "notes": "1.5L Turbo 48V · 7-seater \n\nIndividual Private: \nOTR (excl. insurance) RM122,800\nIntroductory discount RM7,000 → RM115,800\nRoad tax RM120 · Registration RM150 · Number plate RM50 · Ownership RM50\nSum insured RM123,000\nCompany registration fee RM500"
   },
   {
    "id": "mazda-m3-15",
@@ -2642,7 +2642,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda3_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,496 cc · Sedan / Liftback · 日本原装\n\n西马 Individual Private：\nSelling Price RM119,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM90.00 · 注册 RM150 · Ownership RM50\nOTR (没保险) RM120,620.00 · 保额 RM120,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,496 cc · Sedan / Liftback · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM119,900\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM90.00 · Registration RM150 · Ownership RM50\nOTR (excl. insurance) RM120,620.00 · Sum insured RM120,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-m3-20",
@@ -2667,7 +2667,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda3_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · Sedan / Liftback · 日本原装\n\n西马 Individual Private：\nSelling Price RM164,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM166,059.00 · 保额 RM165,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · Sedan / Liftback · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM164,900\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM166,059.00 · Sum insured RM165,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-m3-20sv",
@@ -2692,7 +2692,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda3_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 日本原装\n\n西马 Individual Private：\nSelling Price RM173,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM175,059.00 · 保额 RM174,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM173,900\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM175,059.00 · Sum insured RM174,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-mx5-at",
@@ -2717,7 +2717,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaMX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 日本原装 · 保额估计\n\n西马 Individual Private：\nSelling Price RM295,000\n车牌 RM75 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM296,154.00 · 保额 RM295,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · Made in Japan (CBU) · Sum insured (estimated) \n\nIndividual Private: \nSelling Price RM295,000\nNumber plate RM75 · Handling & Inspection RM350 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM296,154.00 · Sum insured RM295,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-mx5-mt",
@@ -2742,7 +2742,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaMX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 日本原装 · 手排 · 保额估计\n\n西马 Individual Private：\nSelling Price RM293,000\n车牌 RM75 · Handling & Inspection RM350 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM294,154.00 · 保额 RM293,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · Made in Japan (CBU) · Manual · Sum insured (estimated) \n\nIndividual Private: \nSelling Price RM293,000\nNumber plate RM75 · Handling & Inspection RM350 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM294,154.00 · Sum insured RM293,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx30-h",
@@ -2767,7 +2767,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX30_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 含配件 RM3,410 · Premium 颜色 +RM2,000\n\n西马 Individual Private：\nSelling Price RM129,300 + 配件 RM3,410\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM133,819.00 · 保额 RM130,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · incl. accessories RM3,410 · Premium Colour +RM2,000\n\nIndividual Private: \nSelling Price RM129,300 + Accessories RM3,410\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM133,819.00 · Sum insured RM130,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx30-hp",
@@ -2792,7 +2792,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX30_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 含配件 RM3,410 · Premium 颜色 +RM2,000\n\n西马 Individual Private：\nSelling Price RM137,300 + 配件 RM3,410\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM141,819.00 · 保额 RM138,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · incl. accessories RM3,410 · Premium Colour +RM2,000\n\nIndividual Private: \nSelling Price RM137,300 + Accessories RM3,410\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM141,819.00 · Sum insured RM138,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx30-hpp",
@@ -2817,7 +2817,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX30_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · Sunroof · 含配件 RM3,410 · Premium 颜色 +RM2,000\n\n西马 Individual Private：\nSelling Price RM145,300 + 配件 RM3,410\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM379.00 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM149,819.00 · 保额 RM146,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · Sunroof · incl. accessories RM3,410 · Premium Colour +RM2,000\n\nIndividual Private: \nSelling Price RM145,300 + Accessories RM3,410\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM379.00 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM149,819.00 · Sum insured RM146,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx5-20m",
@@ -2842,7 +2842,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 含配件 RM3,060\n\n西马 Individual Private：\nSelling Price RM134,300 + 配件 RM3,060\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM439.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM138,529.20 · 保额 RM135,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · incl. accessories RM3,060\n\nIndividual Private: \nSelling Price RM134,300 + Accessories RM3,060\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM439.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM138,529.20 · Sum insured RM135,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx5-20h",
@@ -2867,7 +2867,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "1,998 cc · 含配件 RM6,160 · Premium 颜色 +RM3,300\n\n西马 Individual Private：\nSelling Price RM146,300 + 配件 RM6,160\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM439.20 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM153,629.20 · 保额 RM147,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "1,998 cc · incl. accessories RM6,160 · Premium Colour +RM3,300\n\nIndividual Private: \nSelling Price RM146,300 + Accessories RM6,160\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM439.20 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM153,629.20 · Sum insured RM147,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx5-25h",
@@ -2892,7 +2892,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · 含配件 RM6,160 · Premium 颜色 +RM3,300\n\n西马 Individual Private：\nSelling Price RM163,400 + 配件 RM6,160\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM171,120.40 · 保额 RM164,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · incl. accessories RM6,160 · Premium Colour +RM3,300\n\nIndividual Private: \nSelling Price RM163,400 + Accessories RM6,160\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM171,120.40 · Sum insured RM164,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx5-25awd",
@@ -2917,7 +2917,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc Turbo · 2025 年份 · 含配件 RM3,160 · Premium 颜色 +RM3,300\n\n西马 Individual Private：\nSelling Price RM165,200 + 配件 RM3,160\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM169,920.40 · 保额 RM166,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc Turbo · 2025 Year · incl. accessories RM3,160 · Premium Colour +RM3,300\n\nIndividual Private: \nSelling Price RM165,200 + Accessories RM3,160\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM169,920.40 · Sum insured RM166,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-ncx5-h",
@@ -2942,7 +2942,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/AllNew_MazdaCX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · Panoramic Sunroof · 日本原装\n\n西马 Individual Private：\nSelling Price RM169,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM171,510.40 · 保额 RM170,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · Panoramic Sunroof · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM169,900\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM171,510.40 · Sum insured RM170,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-ncx5-hnr",
@@ -2967,7 +2967,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/AllNew_MazdaCX5_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · 日本原装\n\n西马 Individual Private：\nSelling Price RM166,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM168,510.40 · 保额 RM167,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM166,900\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM168,510.40 · Sum insured RM167,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx8-m",
@@ -2992,7 +2992,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM163,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM167,960.40 · 保额 RM164,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · incl. accessories RM2,600 · Premium Colour +RM3,000\n\nIndividual Private: \nSelling Price RM163,800 + Accessories RM2,600\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM167,960.40 · Sum insured RM164,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx8-h",
@@ -3017,7 +3017,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM169,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM173,960.40 · 保额 RM170,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · incl. accessories RM2,600 · Premium Colour +RM3,000\n\nIndividual Private: \nSelling Price RM169,800 + Accessories RM2,600\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM173,960.40 · Sum insured RM170,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx8-hp",
@@ -3042,7 +3042,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM184,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM188,960.40 · 保额 RM185,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · incl. accessories RM2,600 · Premium Colour +RM3,000\n\nIndividual Private: \nSelling Price RM184,800 + Accessories RM2,600\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM188,960.40 · Sum insured RM185,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx8-awd",
@@ -3067,7 +3067,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc Turbo · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM199,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM203,960.40 · 保额 RM200,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc Turbo · incl. accessories RM2,600 · Premium Colour +RM3,000\n\nIndividual Private: \nSelling Price RM199,800 + Accessories RM2,600\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM203,960.40 · Sum insured RM200,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx8-22d",
@@ -3092,7 +3092,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2025/MazdaCX8_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,191 cc Diesel · 含配件 RM2,600 · Premium 颜色 +RM3,000\n\n西马 Individual Private：\nSelling Price RM191,800 + 配件 RM2,600\n车牌 RM80 · Handling & Inspection RM300 · 路税 RM592.80 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM195,722.80 · 保额 RM192,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,191 cc Diesel · incl. accessories RM2,600 · Premium Colour +RM3,000\n\nIndividual Private: \nSelling Price RM191,800 + Accessories RM2,600\nNumber plate RM80 · Handling & Inspection RM300 · Road tax RM592.80 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM195,722.80 · Sum insured RM192,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx60-25",
@@ -3117,7 +3117,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX60_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc · 日本原装\n\n西马 Individual Private：\nSelling Price RM198,900\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM200,510.40 · 保额 RM199,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM198,900\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM200,510.40 · Sum insured RM199,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx60-33",
@@ -3142,7 +3142,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX60_Price%28W%29.pdf"
     }
    ],
-   "notes": "3,283 cc Mild Hybrid · 日本原装\n\n西马 Individual Private：\nSelling Price RM250,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM2092.80 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM252,872.80 · 保额 RM250,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "3,283 cc Mild Hybrid · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM250,000\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM2092.80 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM252,872.80 · Sum insured RM250,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-cx80-phev",
@@ -3167,7 +3167,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/MazdaCX80_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,488 cc PHEV · 日本原装\n\n西马 Individual Private：\nSelling Price RM285,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM830.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM286,610.40 · 保额 RM285,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,488 cc PHEV · Made in Japan (CBU) \n\nIndividual Private: \nSelling Price RM285,000\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM830.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM286,610.40 · Sum insured RM285,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "mazda-bt50",
@@ -3192,7 +3192,7 @@
      "url": "https://kentico.mazda.com.my/PriceList/WestMalaysia/2026/Mazda_BT50_Price%28W%29.pdf"
     }
    ],
-   "notes": "2,999 cc Diesel · Pickup\n\n西马 Individual Private：\nSelling Price RM138,000\n车牌 RM80 · Handling & Inspection RM350 · 路税 RM1638.40 · 注册 RM300 · Ownership RM50\nOTR (没保险) RM140,418.40 · 保额 RM138,000\n公司名下注册费 RM500，路税加倍"
+   "notes": "2,999 cc Diesel · Pickup\n\nIndividual Private: \nSelling Price RM138,000\nNumber plate RM80 · Handling & Inspection RM350 · Road tax RM1638.40 · Registration RM300 · Ownership RM50\nOTR (excl. insurance) RM140,418.40 · Sum insured RM138,000\nCompany registration fee RM500, road tax doubled"
   },
   {
    "id": "byd-dolphin-std",
@@ -3217,7 +3217,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_DOLPHIN_Brochure_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM100,000\n路税 RM40 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM100,740\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM100,000\nRoad tax RM40 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM100,740\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-dolphin-ext",
@@ -3242,7 +3242,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_DOLPHIN_Brochure_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM124,900\n路税 RM160 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM125,760\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM124,900\nRoad tax RM160 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM125,760\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-atto2",
@@ -3267,7 +3267,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_25_ATTO-2-Specsheet_Brochure_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM100,000\n路税 豁免 Exempted · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM100,700\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM100,000\nRoad tax exempt Exempted · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM100,700\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-atto3-ultra",
@@ -3292,7 +3292,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM125,800\n路税 RM160 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM126,660\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM125,800\nRoad tax RM160 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM126,660\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-atto3-pre",
@@ -3317,7 +3317,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM138,800\n路税 RM335 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM139,835\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM138,800\nRoad tax RM335 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM139,835\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-atto3-perf",
@@ -3342,7 +3342,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure_ATTO_3_Performance_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM149,800\n路税 RM665 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM151,165\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM149,800\nRoad tax RM665 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM151,165\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-seal6-dyn",
@@ -3367,7 +3367,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure-Seal-6-Update-1_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM100,000\n路税 RM70 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM100,770\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM100,000\nRoad tax RM70 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM100,770\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-seal6-pre",
@@ -3392,7 +3392,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_Brochure-Seal-6-Update-1_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM115,800\n路税 RM180 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM116,680\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM115,800\nRoad tax RM180 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM116,680\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-m6-std",
@@ -3417,7 +3417,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_M-6-Pricing_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM109,800\n路税 RM100 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM110,600\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM109,800\nRoad tax RM100 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM110,600\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-m6-ext",
@@ -3442,7 +3442,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_M-6-Pricing_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM123,800\n路税 RM160 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM124,660\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM123,800\nRoad tax RM160 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM124,660\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-seal-pre",
@@ -3467,7 +3467,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_NEW_SEAL_Brochure_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM171,800\n路税 RM335 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM172,835\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM171,800\nRoad tax RM335 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM172,835\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-seal-perf",
@@ -3492,7 +3492,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_NEW_SEAL_Brochure_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM191,800\n路税 RM965 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM193,465\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM191,800\nRoad tax RM965 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM193,465\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-sealion7-dyn",
@@ -3517,7 +3517,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM163,800\n路税 RM200 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM164,700\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM163,800\nRoad tax RM200 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM164,700\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-sealion7-pre",
@@ -3542,7 +3542,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM188,800\n路税 RM335 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM189,835\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM188,800\nRoad tax RM335 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM189,835\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-sealion7-perf",
@@ -3567,7 +3567,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_2026_SEALION_7_Brochure_Final_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM203,800\n路税 RM965 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM205,465\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM203,800\nRoad tax RM965 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM205,465\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-sealion8-pre",
@@ -3592,7 +3592,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEALION_8_Price_List_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM238,800\n路税 RM715 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM240,215\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM238,800\nRoad tax RM715 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM240,215\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "byd-sealion8-perf",
@@ -3617,7 +3617,7 @@
      "url": "https://byd.simemotors.my/pub/media/wysiwyg/2026-spec-price/BYD_26_SEALION_8_Price_List_WM.pdf"
     }
    ],
-   "notes": "电动车 EV\n\n西马 Personal：\nRRP RM258,800\n路税 RM2915 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM262,415\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+   "notes": "EV\n\nPersonal: \nRRP RM258,800\nRoad tax RM2915 · Registration RM300 · EV Number plate RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (excl. insurance) RM262,415\nSum insured estimated from car price, please confirm with the insurer \nCompany registration fee RM500"
   },
   {
    "id": "chery-e5",
@@ -3642,7 +3642,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2026/01/Omoda-E5_PM_-Pricelist_-01012026.pdf"
     }
    ],
-   "notes": "电动车 EV · 150 kW\n\n西马 Private Individual：\nOTR (没保险) RM146,978\n路税 RM160 · 注册 RM300 · 车牌 RM98 · Ownership RM50\n保额 RM146,400\n公司名下注册费 RM500"
+   "notes": "EV · 150 kW\n\nPrivate Individual: \nOTR (excl. insurance) RM146,978\nRoad tax RM160 · Registration RM300 · Number plate RM98 · Ownership RM50\nSum insured RM146,400\nCompany registration fee RM500"
   },
   {
    "id": "chery-cross",
@@ -3667,7 +3667,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2026/10/PM_Tiggo_Cross_Pricelist_070102026_FA.pdf"
     }
    ],
-   "notes": "1.5 Turbo\n\n西马 Private Individual：\nOTR (没保险) RM88,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM88,500\n公司名下注册费 RM500"
+   "notes": "1.5 Turbo\n\nPrivate Individual: \nOTR (excl. insurance) RM88,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM88,500\nCompany registration fee RM500"
   },
   {
    "id": "chery-cross-se",
@@ -3692,7 +3692,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2026/10/PM_Tiggo_Cross_Pricelist_070102026_FA.pdf"
     }
    ],
-   "notes": "1.5 Turbo · 含 Sport Edition Aerokit RM3,000\n\n西马 Private Individual：\nOTR (没保险) RM91,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM91,500\n公司名下注册费 RM500"
+   "notes": "1.5 Turbo · incl. Sport Edition Aerokit RM3,000\n\nPrivate Individual: \nOTR (excl. insurance) RM91,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM91,500\nCompany registration fee RM500"
   },
   {
    "id": "chery-cross-hev",
@@ -3717,7 +3717,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2026/10/PM_Tiggo_Cross_Pricelist_070102026_FA.pdf"
     }
    ],
-   "notes": "1.5 Hybrid CSH\n\n西马 Private Individual：\nOTR (没保险) RM99,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM99,500\n公司名下注册费 RM500"
+   "notes": "1.5 Hybrid CSH\n\nPrivate Individual: \nOTR (excl. insurance) RM99,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM99,500\nCompany registration fee RM500"
   },
   {
    "id": "chery-o5",
@@ -3742,7 +3742,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2025/09/CHERY.MY_Chery-O5-Pricelist_PM.pdf"
     }
    ],
-   "notes": "1.5 Turbo\n\n西马 Private Individual：\nOTR (没保险) RM116,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM116,400\n公司名下注册费 RM500"
+   "notes": "1.5 Turbo\n\nPrivate Individual: \nOTR (excl. insurance) RM116,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM116,400\nCompany registration fee RM500"
   },
   {
    "id": "chery-t7pro",
@@ -3767,7 +3767,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2025/01/T7P_PM_Pricelist_22122024.pdf"
     }
    ],
-   "notes": "1.6 TGDi\n\n西马 Private Individual：\nOTR (没保险) RM123,800\n路税 RM120 · 注册 RM300 · 车牌 RM80 · Ownership RM50\n保额 RM123,000\n公司名下注册费 RM500"
+   "notes": "1.6 TGDi\n\nPrivate Individual: \nOTR (excl. insurance) RM123,800\nRoad tax RM120 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM123,000\nCompany registration fee RM500"
   },
   {
    "id": "chery-t7phev",
@@ -3792,7 +3792,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2025/10/PM_Tiggo-7-Phev-Pricelist.pdf"
     }
    ],
-   "notes": "PHEV 插电混动 · 1.5 TGDi + DHT\n\n西马 Private Individual：\nOTR (没保险) RM129,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM129,400\n公司名下注册费 RM500"
+   "notes": "PHEV Plug-in hybrid · 1.5 TGDi + DHT\n\nPrivate Individual: \nOTR (excl. insurance) RM129,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM129,400\nCompany registration fee RM500"
   },
   {
    "id": "chery-t8",
@@ -3817,7 +3817,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2026/01/CHERY-TIGGO-8_PM-Pricelist.pdf"
     }
    ],
-   "notes": "1.6 TGDi\n\n西马 Private Individual：\nOTR (没保险) RM129,800\n路税 RM120 · 注册 RM300 · 车牌 RM80 · Ownership RM50\n保额 RM129,500\n公司名下注册费 RM500"
+   "notes": "1.6 TGDi\n\nPrivate Individual: \nOTR (excl. insurance) RM129,800\nRoad tax RM120 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM129,500\nCompany registration fee RM500"
   },
   {
    "id": "chery-t8phev",
@@ -3842,7 +3842,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2025/10/PM_Tiggo-8-Phev-Pricelist.pdf"
     }
    ],
-   "notes": "PHEV 插电混动 · 1.5 TGDi + DHT\n\n西马 Private Individual：\nOTR (没保险) RM159,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM159,400\n公司名下注册费 RM500"
+   "notes": "PHEV Plug-in hybrid · 1.5 TGDi + DHT\n\nPrivate Individual: \nOTR (excl. insurance) RM159,800\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM159,400\nCompany registration fee RM500"
   },
   {
    "id": "chery-t9",
@@ -3867,7 +3867,7 @@
      "url": "https://www.chery.my/wp-content/uploads/2026/06/CHERY.MY_Tiggo-9-PM-Pricelist_2026.pdf"
     }
    ],
-   "notes": "2.0 TGDi + 7DCT · AWD\n\n西马 Private Individual：\nOTR (没保险) RM179,800\n路税 RM439.2 · 注册 RM300 · 车牌 RM80 · Ownership RM50\n保额 RM179,600\n公司名下注册费 RM500"
+   "notes": "2.0 TGDi + 7DCT · AWD\n\nPrivate Individual: \nOTR (excl. insurance) RM179,800\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM179,600\nCompany registration fee RM500"
   }
  ]
 }
