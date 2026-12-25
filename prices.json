@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25f",
+ "version": "2026-12-25g",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -3618,6 +3618,256 @@
     }
    ],
    "notes": "电动车 EV\n\n西马 Personal：\nRRP RM258,800\n路税 RM2915 · 注册 RM300 · EV 车牌 RM150 · Inspection (B2) RM200 · Ownership RM50\nOTR (没保险) RM262,415\n保额按车价估计，请以保险公司为准\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-e5",
+   "brand": "Chery",
+   "model": "Omoda E5",
+   "variant": "",
+   "price": 146978,
+   "insured": 146400,
+   "roadTax": 160,
+   "reg": 300,
+   "plate": 98,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Omoda E5 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/01/Chery_OMODA_E5_Brochure_Jan_2026.pdf"
+    },
+    {
+     "name": "Chery Omoda E5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/01/Omoda-E5_PM_-Pricelist_-01012026.pdf"
+    }
+   ],
+   "notes": "电动车 EV · 150 kW\n\n西马 Private Individual：\nOTR (没保险) RM146,978\n路税 RM160 · 注册 RM300 · 车牌 RM98 · Ownership RM50\n保额 RM146,400\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-cross",
+   "brand": "Chery",
+   "model": "Tiggo Cross",
+   "variant": "1.5 Turbo",
+   "price": 88800,
+   "insured": 88500,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/08/CHERY-MY_Tiggo-Cross-Brochure.pdf"
+    },
+    {
+     "name": "Chery Tiggo Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/10/PM_Tiggo_Cross_Pricelist_070102026_FA.pdf"
+    }
+   ],
+   "notes": "1.5 Turbo\n\n西马 Private Individual：\nOTR (没保险) RM88,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM88,500\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-cross-se",
+   "brand": "Chery",
+   "model": "Tiggo Cross",
+   "variant": "1.5 Turbo Sport Edition",
+   "price": 91800,
+   "insured": 91500,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/08/CHERY-MY_Tiggo-Cross-Brochure.pdf"
+    },
+    {
+     "name": "Chery Tiggo Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/10/PM_Tiggo_Cross_Pricelist_070102026_FA.pdf"
+    }
+   ],
+   "notes": "1.5 Turbo · 含 Sport Edition Aerokit RM3,000\n\n西马 Private Individual：\nOTR (没保险) RM91,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM91,500\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-cross-hev",
+   "brand": "Chery",
+   "model": "Tiggo Cross",
+   "variant": "1.5 Hybrid CSH",
+   "price": 99800,
+   "insured": 99500,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo Cross Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/08/CHERY-MY_Tiggo-Cross-Brochure.pdf"
+    },
+    {
+     "name": "Chery Tiggo Cross Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/10/PM_Tiggo_Cross_Pricelist_070102026_FA.pdf"
+    }
+   ],
+   "notes": "1.5 Hybrid CSH\n\n西马 Private Individual：\nOTR (没保险) RM99,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM99,500\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-o5",
+   "brand": "Chery",
+   "model": "O5",
+   "variant": "1.5 Turbo",
+   "price": 116800,
+   "insured": 116400,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery O5 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/09/CO5_Specsheet_10092025_.pdf"
+    },
+    {
+     "name": "Chery O5 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/09/CHERY.MY_Chery-O5-Pricelist_PM.pdf"
+    }
+   ],
+   "notes": "1.5 Turbo\n\n西马 Private Individual：\nOTR (没保险) RM116,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM116,400\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-t7pro",
+   "brand": "Chery",
+   "model": "Tiggo 7 Pro",
+   "variant": "1.6 TGDi",
+   "price": 123800,
+   "insured": 123000,
+   "roadTax": 120,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo 7 Pro Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/12/Tiggo7pro-26112026_digital.pdf"
+    },
+    {
+     "name": "Chery Tiggo 7 Pro Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/01/T7P_PM_Pricelist_22122024.pdf"
+    }
+   ],
+   "notes": "1.6 TGDi\n\n西马 Private Individual：\nOTR (没保险) RM123,800\n路税 RM120 · 注册 RM300 · 车牌 RM80 · Ownership RM50\n保额 RM123,000\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-t7phev",
+   "brand": "Chery",
+   "model": "Tiggo 7 PHEV CSH",
+   "variant": "1.5 TGDi + DHT",
+   "price": 129800,
+   "insured": 129400,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo 7 PHEV CSH Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/04/Tiggo-7-Phev-brochure.pdf"
+    },
+    {
+     "name": "Chery Tiggo 7 PHEV CSH Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/10/PM_Tiggo-7-Phev-Pricelist.pdf"
+    }
+   ],
+   "notes": "PHEV 插电混动 · 1.5 TGDi + DHT\n\n西马 Private Individual：\nOTR (没保险) RM129,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM129,400\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-t8",
+   "brand": "Chery",
+   "model": "Tiggo 8",
+   "variant": "1.6 TGDi",
+   "price": 129800,
+   "insured": 129500,
+   "roadTax": 120,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo 8 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/04/Tiggo-8-Brochure-1.pdf"
+    },
+    {
+     "name": "Chery Tiggo 8 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/01/CHERY-TIGGO-8_PM-Pricelist.pdf"
+    }
+   ],
+   "notes": "1.6 TGDi\n\n西马 Private Individual：\nOTR (没保险) RM129,800\n路税 RM120 · 注册 RM300 · 车牌 RM80 · Ownership RM50\n保额 RM129,500\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-t8phev",
+   "brand": "Chery",
+   "model": "Tiggo 8 PHEV CSH",
+   "variant": "1.5 TGDi + DHT",
+   "price": 159800,
+   "insured": 159400,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo 8 PHEV CSH Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/05/CHERY_TIGGO-8_PHEV-Brochure.pdf"
+    },
+    {
+     "name": "Chery Tiggo 8 PHEV CSH Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2025/10/PM_Tiggo-8-Phev-Pricelist.pdf"
+    }
+   ],
+   "notes": "PHEV 插电混动 · 1.5 TGDi + DHT\n\n西马 Private Individual：\nOTR (没保险) RM159,800\n路税 RM120 · 注册 RM150 · 车牌 RM80 · Ownership RM50\n保额 RM159,400\n公司名下注册费 RM500"
+  },
+  {
+   "id": "chery-t9",
+   "brand": "Chery",
+   "model": "Tiggo 9",
+   "variant": "2.0 TGDi AWD",
+   "price": 179800,
+   "insured": 179600,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Chery Tiggo 9 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/12/Tiggo-9_Specsheet_24112026Digital.pdf"
+    },
+    {
+     "name": "Chery Tiggo 9 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.chery.my/wp-content/uploads/2026/06/CHERY.MY_Tiggo-9-PM-Pricelist_2026.pdf"
+    }
+   ],
+   "notes": "2.0 TGDi + 7DCT · AWD\n\n西马 Private Individual：\nOTR (没保险) RM179,800\n路税 RM439.2 · 注册 RM300 · 车牌 RM80 · Ownership RM50\n保额 RM179,600\n公司名下注册费 RM500"
   }
  ]
 }
