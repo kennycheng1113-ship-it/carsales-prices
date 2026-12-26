@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26c",
+ "version":"2026-12-26d",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -4273,7 +4273,7 @@
      "url": "https://www.zeekrlife.com/published/assets/1fe9888c6a699bb19e0a176abb7c46d08613bec288cc17989fc619f6403facee/Zeekr_7X_Brochure_PM.pdf"
     }
    ],
-   "notes": "EV · RWD Long Range · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM195,175\nRoad tax RM575 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM193,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+   "notes": "EV · RWD · 100 kWh · 615 km (WLTP) · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM195,175\nRoad tax RM575 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM193,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
   },
   {
    "id": "zeekr-7x-awd",
@@ -4293,7 +4293,7 @@
      "url": "https://www.zeekrlife.com/published/assets/1fe9888c6a699bb19e0a176abb7c46d08613bec288cc17989fc619f6403facee/Zeekr_7X_Brochure_PM.pdf"
     }
    ],
-   "notes": "EV · AWD · 0-100 3.8 s · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM233,340\nRoad tax RM1740 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM230,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+   "notes": "EV · AWD · 100 kWh · 543 km (WLTP) · 646 PS · 0-100 3.8 s · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM233,340\nRoad tax RM1740 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM230,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
   },
   {
    "id": "zeekr-009",
