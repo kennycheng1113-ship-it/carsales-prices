@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25i",
+ "version": "2026-12-26a",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -4043,6 +4043,206 @@
     }
    ],
    "notes": "2.0 TGDi · 245 hp · 385 Nm · AWD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM198,800\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM197,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-dashing",
+   "brand": "Jetour",
+   "model": "Dashing",
+   "variant": "Comfort",
+   "price": 110200,
+   "insured": 110000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour Dashing Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2025/08/Jetour-Dashing-eBrochure.pdf"
+    },
+    {
+     "name": "Jetour Dashing Comfort Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/01/JETOUR0005-Jetour-Dashing-Spec-Flyer-A4-Vertical-Peninsular.pdf"
+    }
+   ],
+   "notes": "1.5 TCI · 156 PS · 230 Nm · 6DCT\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM110,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM110,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-dashing-prime",
+   "brand": "Jetour",
+   "model": "Dashing",
+   "variant": "Prime",
+   "price": 117200,
+   "insured": 117000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour Dashing Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2025/08/Jetour-Dashing-eBrochure.pdf"
+    },
+    {
+     "name": "Jetour Dashing Prime Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/01/JETOUR0005-Jetour-Dashing-Spec-Flyer-A4-Vertical-Peninsular.pdf"
+    }
+   ],
+   "notes": "1.5 TCI · 156 PS · 230 Nm · 6DCT\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM117,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM117,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-vt9",
+   "brand": "Jetour",
+   "model": "VT9",
+   "variant": "Comfort",
+   "price": 119200,
+   "insured": 119000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour VT9 Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/01/JETOUR0008-JETOUR-VT9-POSM_Brochure_Jan-2026.pdf"
+    },
+    {
+     "name": "Jetour VT9 Comfort Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/01/JETOUR0008-JETOUR-VT9-POSM_Spec-Sheet-Flyer_A4_Peninsular_Malaysia_Jan2026.pdf"
+    }
+   ],
+   "notes": "1.5 TCI · 156 PS · 230 Nm · 6DCT · 7-seater\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM119,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM119,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-vt9-prime",
+   "brand": "Jetour",
+   "model": "VT9",
+   "variant": "Prime",
+   "price": 124200,
+   "insured": 124000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour VT9 Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/01/JETOUR0008-JETOUR-VT9-POSM_Brochure_Jan-2026.pdf"
+    },
+    {
+     "name": "Jetour VT9 Prime Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/01/JETOUR0008-JETOUR-VT9-POSM_Spec-Sheet-Flyer_A4_Peninsular_Malaysia_Jan2026.pdf"
+    }
+   ],
+   "notes": "1.5 TCI · 156 PS · 230 Nm · 6DCT · 7-seater\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM124,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM124,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-t1",
+   "brand": "Jetour",
+   "model": "T1",
+   "variant": "1.5 TGDi 2WD",
+   "price": 130200,
+   "insured": 129000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour T1 Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/t1/assets/files/t1/T1%20Brochure_Booklet_NEW_FA_E.pdf"
+    },
+    {
+     "name": "Jetour T1 1.5 TGDi 2WD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/t1/assets/files/t1/T1%20Est%20Price%20List%20PM%2022072026.pdf"
+    }
+   ],
+   "notes": "1.5 TGDi 2WD · estimated price, confirm with Jetour\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM130,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM129,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-t1-xwd",
+   "brand": "Jetour",
+   "model": "T1",
+   "variant": "2.0 TGDi XWD",
+   "price": 147669.2,
+   "insured": 146000,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour T1 Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/t1/assets/files/t1/T1%20Brochure_Booklet_NEW_FA_E.pdf"
+    },
+    {
+     "name": "Jetour T1 2.0 TGDi XWD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/t1/assets/files/t1/T1%20Est%20Price%20List%20PM%2022072026.pdf"
+    }
+   ],
+   "notes": "2.0 TGDi XWD · estimated price, confirm with Jetour\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM147,669.2\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM146,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-t2",
+   "brand": "Jetour",
+   "model": "T2",
+   "variant": "2.0 TGDi XWD",
+   "price": 157669.2,
+   "insured": 156000,
+   "roadTax": 439.2,
+   "reg": 300,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour T2 Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/03/JETOUR0041-Jetour-T2-eBrochure-16032026.pdf"
+    },
+    {
+     "name": "Jetour T2 2.0 TGDi XWD Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/wp-content/uploads/2026/03/JETOUR0041-Jetour-T2-Flyer_A4_Vertical.pdf"
+    }
+   ],
+   "notes": "2.0 TGDi · 180 kW · 375 Nm · 7DCT · XWD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM157,669.2\nRoad tax RM439.2 · Registration RM300 · Number plate RM80 · Ownership RM50\nSum insured RM156,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "jetour-t2idm",
+   "brand": "Jetour",
+   "model": "T2 i-DM",
+   "variant": "1.5 TGDi i-DM",
+   "price": 163200,
+   "insured": 160000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 80,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Jetour T2 i-DM Brochure",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/t2-phev/assets/temp/T2%20i-DM%20Brouchure.pdf"
+    },
+    {
+     "name": "Jetour T2 i-DM 1.5 TGDi i-DM Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://jetour.com.my/models/t2-phev/assets/temp/JETOUR%20T2%20i-DM%20Price%20List%20(Peninsular%20Malaysia).pdf"
+    }
+   ],
+   "notes": "PHEV · 1.5 TGDi + dual motor · 265 kW · 610 Nm · 18.4 kWh · up to 100+ km EV\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM163,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM160,000\nCompany registration fee RM500"
   }
  ]
 }
