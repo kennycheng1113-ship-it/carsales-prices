@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26b",
+ "version": "2026-12-26c",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -4194,6 +4194,181 @@
     }
    ],
    "notes": "PHEV · 1.5 TGDi + dual motor · 265 kW · 610 Nm · 18.4 kWh · up to 100+ km EV\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM163,200\nRoad tax RM120 · Registration RM150 · Number plate RM80 · Ownership RM50\nSum insured RM160,000\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-x",
+   "brand": "Zeekr",
+   "model": "X",
+   "variant": "Premium RWD",
+   "price": 159995,
+   "insured": 158000,
+   "roadTax": 395,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr X Brochure + Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/7e26e450408364b43ef044b0e209151d2473f7c2a32de0a9226f3fd637fae0c2/Zeekr_X_Brochure_PM.pdf"
+    }
+   ],
+   "notes": "EV · RWD · 66 kWh · 445 km (WLTP) · 0-100 5.3 s\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM159,995\nRoad tax RM395 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM158,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-x-awd",
+   "brand": "Zeekr",
+   "model": "X",
+   "variant": "Flagship AWD",
+   "price": 177465,
+   "insured": 175000,
+   "roadTax": 865,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr X Brochure + Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/7e26e450408364b43ef044b0e209151d2473f7c2a32de0a9226f3fd637fae0c2/Zeekr_X_Brochure_PM.pdf"
+    }
+   ],
+   "notes": "EV · AWD · 415 km (WLTP) · 0-100 3.7 s\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM177,465\nRoad tax RM865 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM175,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-7x",
+   "brand": "Zeekr",
+   "model": "7X",
+   "variant": "RWD Standard",
+   "price": 184175,
+   "insured": 182000,
+   "roadTax": 575,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr 7X Brochure + Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/1fe9888c6a699bb19e0a176abb7c46d08613bec288cc17989fc619f6403facee/Zeekr_7X_Brochure_PM.pdf"
+    }
+   ],
+   "notes": "EV · RWD · 480 km (WLTP) · 0-100 6.0 s · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM184,175\nRoad tax RM575 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM182,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-7x-lr",
+   "brand": "Zeekr",
+   "model": "7X",
+   "variant": "RWD Long Range",
+   "price": 195175,
+   "insured": 193000,
+   "roadTax": 575,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr 7X Brochure + Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/1fe9888c6a699bb19e0a176abb7c46d08613bec288cc17989fc619f6403facee/Zeekr_7X_Brochure_PM.pdf"
+    }
+   ],
+   "notes": "EV · RWD Long Range · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM195,175\nRoad tax RM575 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM193,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-7x-awd",
+   "brand": "Zeekr",
+   "model": "7X",
+   "variant": "AWD Performance",
+   "price": 233340,
+   "insured": 230000,
+   "roadTax": 1740,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr 7X Brochure + Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/1fe9888c6a699bb19e0a176abb7c46d08613bec288cc17989fc619f6403facee/Zeekr_7X_Brochure_PM.pdf"
+    }
+   ],
+   "notes": "EV · AWD · 0-100 3.8 s · 800 V\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM233,340\nRoad tax RM1740 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM230,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-009",
+   "brand": "Zeekr",
+   "model": "009",
+   "variant": "Executive 7-Seater FWD",
+   "price": 305995,
+   "insured": 304000,
+   "roadTax": 395,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr 009 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/ca6039c1219893e0aeda25e98a567c88d1ae6cb5fe6a650d2070dfd26f8da526/Zeekr_009_Brochure.pdf"
+    },
+    {
+     "name": "Zeekr 009 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/37146dd1a0aa15a61a4e33a8bbbef07863717fa8c18f46f98443989376f4762f/Zeekr_009_Pricelist.pdf"
+    }
+   ],
+   "notes": "EV MPV · 7-seater · 604 km (WLTP) · 0-100 7.9 s\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM305,995\nRoad tax RM395 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM304,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-009-lux",
+   "brand": "Zeekr",
+   "model": "New 009",
+   "variant": "Luxury 7-Seater AWD",
+   "price": 364115,
+   "insured": 359000,
+   "roadTax": 3515,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr New 009 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/d85dfdef20d31f8017ca226b24427d616521b8de3b0c8cac78b5ee7e9bb5bec8/New_Zeekr_009_Brochure.pdf"
+    },
+    {
+     "name": "Zeekr New 009 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/22059eecc9ecd9f2fb3ecbd5ff6e05e836743371d20e5d86922510dea54a3bf3/New_Zeekr_009_Pricelist-1.pdf"
+    }
+   ],
+   "notes": "EV MPV · 7-seater · AWD · 108 kWh · 540 km (WLTP) · 0-100 4.2 s\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM364,115\nRoad tax RM3515 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM359,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "zeekr-009-ultra",
+   "brand": "Zeekr",
+   "model": "New 009",
+   "variant": "Ultra-Luxury 6-Seater AWD",
+   "price": 374115,
+   "insured": 369000,
+   "roadTax": 3515,
+   "reg": 300,
+   "plate": 200,
+   "insp": 250,
+   "brochures": [
+    {
+     "name": "Zeekr New 009 Brochure",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/d85dfdef20d31f8017ca226b24427d616521b8de3b0c8cac78b5ee7e9bb5bec8/New_Zeekr_009_Brochure.pdf"
+    },
+    {
+     "name": "Zeekr New 009 Price List (Semenanjung)",
+     "type": "application/pdf",
+     "url": "https://www.zeekrlife.com/published/assets/22059eecc9ecd9f2fb3ecbd5ff6e05e836743371d20e5d86922510dea54a3bf3/New_Zeekr_009_Pricelist-1.pdf"
+    }
+   ],
+   "notes": "EV MPV · 6-seater · AWD · 108 kWh · 540 km (WLTP) · 0-100 4.2 s\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM374,115\nRoad tax RM3515 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM369,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
   }
  ]
 }
