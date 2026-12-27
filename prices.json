@@ -1,5 +1,5 @@
 {
- "version":"2026-12-26d",
+ "version": "2026-12-27a",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -4369,6 +4369,156 @@
     }
    ],
    "notes": "EV MPV · 6-seater · AWD · 108 kWh · 540 km (WLTP) · 0-100 4.2 s\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM374,115\nRoad tax RM3515 · Registration RM300 · EV number plate RM200 · Inspection & handling RM250 · Ownership RM50\nSum insured about RM369,000 (estimate, confirm with insurer)\nCompany registration fee RM500"
+  },
+  {
+   "id": "xpeng-g6",
+   "brand": "XPeng",
+   "model": "G6",
+   "variant": "RWD Standard Range",
+   "price": 159948,
+   "insured": 158000,
+   "roadTax": 510,
+   "reg": 300,
+   "plate": 200,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "XPeng G6 Brochure",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/fa3ed41102d94eb09b552c88e483f4ff.pdf"
+    },
+    {
+     "name": "XPeng G6 Specifications",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/a6130a4e376b4711806b741f07b2f4ca.pdf"
+    }
+   ],
+   "notes": "EV · RWD · 185 kW · 68.5 kWh LFP · 480 km (WLTP) · 0-100 6.9 s · CKD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM159,948\nSelling price RM158,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM158,000 (estimate, confirm with insurer)"
+  },
+  {
+   "id": "xpeng-g6-lr",
+   "brand": "XPeng",
+   "model": "G6",
+   "variant": "RWD Long Range",
+   "price": 180013,
+   "insured": 178000,
+   "roadTax": 575,
+   "reg": 300,
+   "plate": 200,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "XPeng G6 Brochure",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/fa3ed41102d94eb09b552c88e483f4ff.pdf"
+    },
+    {
+     "name": "XPeng G6 Specifications",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/a6130a4e376b4711806b741f07b2f4ca.pdf"
+    }
+   ],
+   "notes": "EV · RWD · 218 kW · 80.8 kWh LFP · 535 km (WLTP) · 0-100 6.7 s · CKD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM180,013\nSelling price RM178,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM178,000 (estimate, confirm with insurer)"
+  },
+  {
+   "id": "xpeng-g6-awd",
+   "brand": "XPeng",
+   "model": "G6",
+   "variant": "AWD Performance",
+   "price": 191523,
+   "insured": 189000,
+   "roadTax": 1085,
+   "reg": 300,
+   "plate": 200,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "XPeng G6 Brochure",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/fa3ed41102d94eb09b552c88e483f4ff.pdf"
+    },
+    {
+     "name": "XPeng G6 Specifications",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/a6130a4e376b4711806b741f07b2f4ca.pdf"
+    }
+   ],
+   "notes": "EV · AWD · 358 kW · 80.8 kWh LFP · 510 km (WLTP) · 0-100 4.1 s · CKD\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM191,523\nSelling price RM189,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM189,000 (estimate, confirm with insurer)"
+  },
+  {
+   "id": "xpeng-x9",
+   "brand": "XPeng",
+   "model": "X9",
+   "variant": "2WD Standard Range",
+   "price": 281073,
+   "insured": 279000,
+   "roadTax": 635,
+   "reg": 300,
+   "plate": 200,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "XPeng X9 Brochure",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/553fbc6101d4447881c703e7d4933704.pdf"
+    },
+    {
+     "name": "XPeng X9 Specifications",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/9a7e88ebb89d4f16979d8343322f3e0e.pdf"
+    }
+   ],
+   "notes": "EV MPV · 7-seater · 250 kW · 94.8 kWh LFP · 535 km (WLTP) · 0-100 8.2 s · CBU\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM281,073\nSelling price RM279,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM279,000 (estimate, confirm with insurer)"
+  },
+  {
+   "id": "xpeng-x9-lr",
+   "brand": "XPeng",
+   "model": "X9",
+   "variant": "2WD Long Range",
+   "price": 299073,
+   "insured": 297000,
+   "roadTax": 635,
+   "reg": 300,
+   "plate": 200,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "XPeng X9 Brochure",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/553fbc6101d4447881c703e7d4933704.pdf"
+    },
+    {
+     "name": "XPeng X9 Specifications",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/9a7e88ebb89d4f16979d8343322f3e0e.pdf"
+    }
+   ],
+   "notes": "EV MPV · 7-seater · 250 kW · 110 kWh NMC · 615 km (WLTP) · 0-100 7.75 s · CBU\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM299,073\nSelling price RM297,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM297,000 (estimate, confirm with insurer)"
+  },
+  {
+   "id": "xpeng-x9-awd",
+   "brand": "XPeng",
+   "model": "X9",
+   "variant": "AWD Performance",
+   "price": 335573,
+   "insured": 333000,
+   "roadTax": 1135,
+   "reg": 300,
+   "plate": 200,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "XPeng X9 Brochure",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/553fbc6101d4447881c703e7d4933704.pdf"
+    },
+    {
+     "name": "XPeng X9 Specifications",
+     "type": "application/pdf",
+     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/9a7e88ebb89d4f16979d8343322f3e0e.pdf"
+    }
+   ],
+   "notes": "EV MPV · 7-seater · AWD · 110 kWh NMC · 580 km (WLTP) · 0-100 5.9 s · CBU\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM335,573\nSelling price RM333,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM333,000 (estimate, confirm with insurer)"
   }
  ]
 }
