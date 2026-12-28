@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27a",
+ "version": "2026-12-28a",
  "note": "Official prices, Peninsular Malaysia, private. Edit and bump version to push to all phones.",
  "cars": [
   {
@@ -4519,6 +4519,281 @@
     }
    ],
    "notes": "EV MPV · 7-seater · AWD · 110 kWh NMC · 580 km (WLTP) · 0-100 5.9 s · CBU\n\nPrivate Individual (Peninsular):\nOTR (excl. insurance) RM335,573\nSelling price RM333,888 + road tax, registration, EV plate and ownership (fee split estimated, confirm with XPeng)\nSum insured about RM333,000 (estimate, confirm with insurer)"
+  },
+  {
+   "id": "mitsubishi-xpander",
+   "brand": "Mitsubishi",
+   "model": "Xpander",
+   "variant": "1.5 4AT",
+   "price": 99980,
+   "insured": 99000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Mitsubishi Xpander Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/xpander-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Xpander Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/xpander-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "1.5L MIVEC petrol · 105 PS · 141 Nm · 4AT · 7-seater MPV\n\nPrivate Individual (Peninsular):\nSelling price RM99,640 · Number plate RM50\nRoad tax RM90 · Registration RM150 · H.P. ownership claim RM50\nOTR (excl. insurance) RM99,980\nInsured value RM99,000\nQuartz White Pearl +RM400"
+  },
+  {
+   "id": "mitsubishi-xpander-plus",
+   "brand": "Mitsubishi",
+   "model": "Xpander",
+   "variant": "Plus 1.5 4AT",
+   "price": 109980,
+   "insured": 109000,
+   "roadTax": 90,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Mitsubishi Xpander Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/xpander-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Xpander Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/xpander-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "1.5L MIVEC petrol · 105 PS · 141 Nm · 4AT · 7-seater MPV\n\nPrivate Individual (Peninsular):\nSelling price RM109,640 · Number plate RM50\nRoad tax RM90 · Registration RM150 · H.P. ownership claim RM50\nOTR (excl. insurance) RM109,980\nInsured value RM109,000\nQuartz White Pearl +RM400"
+  },
+  {
+   "id": "mitsubishi-xforce-urban",
+   "brand": "Mitsubishi",
+   "model": "Xforce",
+   "variant": "Urban 1.5 CVT",
+   "price": 109980,
+   "insured": 109000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Mitsubishi Xforce Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/xforce-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Xforce Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/xforce-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "1.5L MIVEC petrol · 105 PS · 141 Nm · CVT · SUV\n\nPrivate Individual (Peninsular):\nSelling price RM109,610 · Number plate RM50\nRoad tax RM120 · Registration RM150 · H.P. ownership claim RM50\nOTR (excl. insurance) RM109,980\nInsured value RM109,000\nQuartz White Pearl +RM400"
+  },
+  {
+   "id": "mitsubishi-xforce-ultimate",
+   "brand": "Mitsubishi",
+   "model": "Xforce",
+   "variant": "Ultimate 1.5 CVT",
+   "price": 119980,
+   "insured": 119000,
+   "roadTax": 120,
+   "reg": 150,
+   "plate": 50,
+   "insp": 0,
+   "brochures": [
+    {
+     "name": "Mitsubishi Xforce Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/xforce-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Xforce Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/xforce-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "1.5L MIVEC petrol · 105 PS · 141 Nm · CVT · SUV\n\nPrivate Individual (Peninsular):\nSelling price RM119,610 · Number plate RM50\nRoad tax RM120 · Registration RM150 · H.P. ownership claim RM50\nOTR (excl. insurance) RM119,980\nInsured value RM119,000\nQuartz White Pearl +RM400"
+  },
+  {
+   "id": "mitsubishi-triton-sc-mt",
+   "brand": "Mitsubishi",
+   "model": "Triton Single Cab",
+   "variant": "2.4 4x4 MT",
+   "price": 104980,
+   "insured": 103000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Single Cab Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-single-cab-mt-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Single Cab Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-single-cab-mt-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L turbo diesel · 184 PS · 430 Nm · 6MT · 4x4 single cab\n\nPrivate Individual (Peninsular):\nSelling price RM103,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM104,980\nInsured value RM103,000"
+  },
+  {
+   "id": "mitsubishi-triton-sc-at",
+   "brand": "Mitsubishi",
+   "model": "Triton Single Cab",
+   "variant": "2.4 4x4 AT",
+   "price": 107980,
+   "insured": 106000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Single Cab Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-single-cab-at-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Single Cab Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-single-cab-at-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L turbo diesel · 184 PS · 430 Nm · 6AT · 4x4 single cab\n\nPrivate Individual (Peninsular):\nSelling price RM106,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM107,980\nInsured value RM106,000"
+  },
+  {
+   "id": "mitsubishi-triton-gl-mt",
+   "brand": "Mitsubishi",
+   "model": "Triton",
+   "variant": "GL 2.4 4x4 MT",
+   "price": 114980,
+   "insured": 113000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L turbo diesel · 184 PS · 430 Nm · 6MT · 4x4 double cab\n\nPrivate Individual (Peninsular):\nSelling price RM113,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM114,980\nInsured value RM113,000"
+  },
+  {
+   "id": "mitsubishi-triton-gl-at",
+   "brand": "Mitsubishi",
+   "model": "Triton",
+   "variant": "GL 2.4 4x4 AT",
+   "price": 116980,
+   "insured": 115000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L turbo diesel · 184 PS · 430 Nm · 6AT · 4x4 double cab\n\nPrivate Individual (Peninsular):\nSelling price RM115,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM116,980\nInsured value RM115,000"
+  },
+  {
+   "id": "mitsubishi-triton-premium",
+   "brand": "Mitsubishi",
+   "model": "Triton",
+   "variant": "Premium 2.4 4x4 AT",
+   "price": 145980,
+   "insured": 144000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L turbo diesel · 184 PS · 430 Nm · 6AT · 4x4 double cab\n\nPrivate Individual (Peninsular):\nSelling price RM144,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM145,980\nInsured value RM144,000"
+  },
+  {
+   "id": "mitsubishi-triton-athlete",
+   "brand": "Mitsubishi",
+   "model": "Triton",
+   "variant": "Athlete 2.4 4x4 AT",
+   "price": 159980,
+   "insured": 158000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L bi-turbo diesel · 204 PS · 470 Nm · 6AT · 4x4 double cab\n\nPrivate Individual (Peninsular):\nSelling price RM158,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM159,980\nInsured value RM158,000"
+  },
+  {
+   "id": "mitsubishi-triton-ce",
+   "brand": "Mitsubishi",
+   "model": "Triton",
+   "variant": "Athlete Championship Edition 4x4 AT",
+   "price": 169980,
+   "insured": 168000,
+   "roadTax": 793.6,
+   "reg": 300,
+   "plate": 30,
+   "insp": 200,
+   "brochures": [
+    {
+     "name": "Mitsubishi Triton Brochure",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/brochures/triton-championship-edition-brochure.pdf"
+    },
+    {
+     "name": "Mitsubishi Triton Price List",
+     "type": "application/pdf",
+     "url": "https://www.mitsubishi-motors.com.my/wp-content/uploads/pricelist/triton-championship-edition-pricelist-pm.pdf"
+    }
+   ],
+   "notes": "2.4L bi-turbo diesel · 204 PS · 470 Nm · 6AT · 4x4 · Jet Black Mica only\n\nPrivate Individual (Peninsular):\nSelling price RM168,606.4 · Inspection & handling RM200 · Number plate RM30\nRoad tax RM793.6 · Registration RM300 · H.P. ownership claim RM50\nOTR (excl. insurance) RM169,980\nInsured value RM168,000"
   }
  ]
 }
